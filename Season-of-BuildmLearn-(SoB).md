@@ -8,7 +8,7 @@ Season of BuildmLearn (SoB) is a community outreach program hosted by the Buildm
 
 The program helps interested students to gain experience by working on BuildmLearn projects at an international level. It fosters values of innovation, collaboration, learning on the job and familiarizing oneself with the rhythms and processes of software development.
 
-All selected students would be allowed to work on BuildmLearn projects (project ideas available here). They would be assigned mentors who would supervise their work and make sure they are productive. 
+All selected students would be allowed to work on BuildmLearn projects (project ideas available [here](https://github.com/BuildmLearn/BuildmLearn-Toolkit/wiki/Project-Ideas)). They would be assigned mentors who would supervise their work and make sure they are productive. 
 
 Participating in this program and submitting your code to an open source project is valuable to have in your resume when you're looking for your first job!
 
