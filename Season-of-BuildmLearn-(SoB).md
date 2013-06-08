@@ -28,7 +28,7 @@ Participating in this program and submitting your code to an open source project
 
 ## What would the duration of the program?
 
-This program is typically for the duration of 3 months. The program begins on 10 June until 10 September.
+This program is typically for the duration of 3 months. The program begins on 17 June until 17 September.
 
 ## How can you apply?
 
