@@ -4,11 +4,11 @@ We would like to welcome all students to participate in the **Season of BuildmLe
 
 ## What is this program?
 
-Season of BuildmLearn (SoB) is a community outreach program hosted by the BuildmLearn community. It is meant for students of computer science or information technology (engineering or applications) who are interested in working on open source projects. An implicit goal of the program is to equip the students with the skills and make him/her a valuable participant in Free and Open Source software communities. 
+Season of BuildmLearn (SoB) is a community outreach program hosted by the BuildmLearn community. It is meant for students of Computer Science or Information Technology (engineering or applications), User Research and Design, who are interested in working on open source projects. An implicit goal of the program is to equip the students with the skills and make him/her a valuable participant in Free and Open Source software communities. 
 
 The program helps interested students to gain experience by working on BuildmLearn projects at an international level. It fosters values of innovation, collaboration, learning on the job and familiarizing oneself with the rhythms and processes of software development.
 
-All selected students would be allowed to work on BuildmLearn projects (project ideas available [here](https://github.com/BuildmLearn/BuildmLearn-Toolkit/wiki/Project-Ideas)). They would be assigned mentors who would supervise their work and make sure they are productive. 
+All selected students would be allowed to work on BuildmLearn projects (project ideas available [here](https://github.com/BuildmLearn/BuildmLearn-Toolkit/wiki/Project-Ideas)). They would be assigned mentors who would supervise their work and make sure they are productive. Students do not need to travel anywhere, they can work on the projects from their home or wherever they are :)
 
 Participating in this program and submitting your code to an open source project is valuable to have in your resume when you're looking for your first job!
 
