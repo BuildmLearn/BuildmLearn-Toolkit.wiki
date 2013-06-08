@@ -34,5 +34,6 @@ This program is typically for the duration of 3 months. The program begins on 10
 
 Please fill the application form available here: http://goo.gl/2PgxZ
 
-The application period starts on 8 June 2013 and the last date for submitting your applications is **15 June 2013**. All students who have applied to the program would be intimated on **16 June 2013**.
-.
+The application period starts on 8 June 2013 and the last date for submitting your applications is **15 June 2013**.
+
+All students who have applied to the program would be intimated on **16 June 2013**.
