@@ -13,6 +13,7 @@ The 'To Do items' list some tasks that are immediately required to be worked on.
 * Make the toolkit window compact or get rid of too much white space on the screen.
 * Optimize the toolkit UI for low resolution screens. We should support as low as 800x600 resolution unless there are any other conditions.
 * Localization effort for a couple of key languages.
+* Support non-Windows environment, enabling the toolkit to run on other operating systems like Linux and Mac. This would require a recompilation of the existing code base with respective environments, and any minor tweaks wherever necessary.
 
 **Testing:**
 * Test the toolkit on different resolutions. The toolkit has few minor bugs, list them and assign them to be fixed in the next version.
