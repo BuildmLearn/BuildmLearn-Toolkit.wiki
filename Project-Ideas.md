@@ -53,6 +53,8 @@ Ideally, we would prefer a student of User research, Human-Computer Interaction 
 
 ## Design and UI refinements
 
-We would require some UI refinements to the BuildmLearn Toolkit for the future versions. We're happy to work with some design students who may like to propose more usable designs for the toolkit or propose tweaks to the exisiting desgin for better usability.
+We would require some UI refinements to the BuildmLearn Toolkit for the future versions. We're happy to work with some design students who may like to propose more usable designs for the toolkit or propose tweaks to the existing desgin for better usability.
 
 Ideally, we would prefer a student of Design, Human-Computer Interaction or Psychology to volunteer for this. Students with engineering background may also help with this task if they are interested.
+
+Other than this, we intend to create a flash mockups, videos and banners which can demonstrate the utility of the BuildmLearn toolkit. These graphic assets would be really helpful to spread awareness among teachers and adopt our toolkit to create m-Learning applications.
