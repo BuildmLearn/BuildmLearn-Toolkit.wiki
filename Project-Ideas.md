@@ -50,11 +50,11 @@ The BuildmLearn toolkit is in it's intial phase and has good potential to prove 
 
 The BuilmLearn Toolkit helps teachers supplement other technology aids for teaching and reaching out to students in interesting ways. We would like to conduct couple of user research studies for this tool in different parts of the world. The objective of this study would be to observe teachers (or parents) use this tool to create m-learning applications for students and collect useful feedback/suggestions on improvements and new features.
 
-Ideally, we would prefer a student of User research, Human-Computer Interaction or Psychology to volunteer for this. Students with engineering background may also help with this task if they are i and UI refinementsgn and UI refinements
+Ideally, we would prefer a student of User research, Human-Computer Interaction, Sociology or Psychology to volunteer for this. Students with engineering background may also help with this task, especially with UI refinements and prototyping, if they are interested.
 
 ## Design and UI refinements
 
-We would require some UI refinements to the BuildmLearn Toolkit for the future versions. We're happy to work with some design students who may like to propose more usable designs for the toolkit or propose tweaks to the existing desgin for better usability.
+We would require some UI refinements to the BuildmLearn Toolkit for the future versions. We're happy to work with some design students who may like to propose more usable designs for the toolkit or propose tweaks to the existing design for better usability.
 
 Ideally, we would prefer a student of Design, Human-Computer Interaction or Psychology to volunteer for this. Students with engineering background may also help with this task if they are interested.
 
