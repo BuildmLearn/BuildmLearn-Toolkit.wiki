@@ -27,7 +27,7 @@ Below are some of the application templates that have been decided to be develop
 
 * **Application template with a tabbed interface** - This interface is useful for teachers to share organized information for students. This template can also be useful to create a conference application - the user can use sections like details of the conference, schedule, etc. as tabs
 * **Application template to allow adding content in a table form** - rows and columns. This kind of template may be very useful for sharing timetables of a class, schedule of an exam or schedule of a one day event, etc.
-
+* **Video template** - This template would allow teachers to add videos to the application. Ideally generating a collection of videos for the student with some possible custom notes.
 One of the tasks at hand is to Explore more application templates which can be useful for teachers and students.
 
 ## Streamlining the toolkit menus and shortcuts
