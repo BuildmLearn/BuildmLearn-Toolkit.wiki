@@ -2,10 +2,10 @@ BuildmLearn would be applying to participate in Google Summer of Code 2014 progr
 
 Note: We would suggest you to try the toolkit as an end user first before staring to work on any of the ideas.
 
-==Mobile app development==
+##Mobile app development
 
-==Translation Tools==
+##Translation Tools
 
-==Toolkit related ideas==
+##Toolkit related ideas
 
-==Testing and User research==
+##Testing and User research
