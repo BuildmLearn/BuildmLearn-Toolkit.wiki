@@ -5,7 +5,8 @@ Note: We would suggest you to try the toolkit as an end user first before starin
 ##Mobile Application Development
 
 ###Summary:
-We are looking to develop several educational mobile applications on various platforms, and publish them to various mobile app stores. Some of these ideas are listed below. We are also looking for some interesting ideas to create mLearning applications, if students have ideas of their own and wish to submit their own proposals, we would welcome this as well. 
+We are looking to develop several educational mobile applications on various platforms, and make them available freely on various mobile app stores. Some of these ideas are listed below. 
+We are also looking for some interesting ideas to create mLearning applications, if students have ideas of their own and wish to submit their own proposals, we would welcome this as well. 
 
 ###Skills:
 To get selected for this, it is good to have some knowledge of mobile application development in one or more of these platforms: Android, Windows Phone, iPhone, Nokia Asha (J2ME) or HTML5 web platform. 
