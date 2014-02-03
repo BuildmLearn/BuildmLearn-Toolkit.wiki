@@ -51,8 +51,6 @@ For example, one such scripting tool would function in the following way:
 
 We would like the student to start developing this tool for either Linux / Windows platform. If time permits, we would like to support both platforms.
 
-##Toolkit related ideas
-
 ##Testing and Bug fixing
 ###Summary:
 We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for testing the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. 
