@@ -33,6 +33,24 @@ When the user chooses a sensor / parameter from the available - the live data fr
 
 ##Translation Tools
 
+###Summary:
+We are planning to create some new tools for helping us in translating strings to various languages. Basically, these would be Python scripts that would automate translations. 
+
+###Skills:
+Pre-requisite knowledge of Python language is good to have when submitting your applications for this task. It is not absolutely mandatory to know Python to apply to work on this, we would consider students with a good learning ability who have worked on any programming language.
+
+###Details:
+We have more than one ideas for creating translation tools. 
+
+For example, one such scripting tool would function in the following way:
+* Provide a basic interface to the user and ask for an input CSV file
+* The interface would also contain options for setting source and destination languages.
+* Once the user provides the CSV / excel file, the script would translate the strings in the first column using a REST API (google / bing translate APIs). 
+* When done, the output would be a CSV /  excel file which contains translated strings. The translated strings would be ordered in different columns / spreadsheets for each language.
+* The user interface of the tool may also provide options to choose as to which REST API services to use. For e.g. google / bing translate APIs.
+
+We would like the student to start developing this tool for either Linux / Windows platform. If time permits, we would like to support both platforms.
+
 ##Toolkit related ideas
 
 ##Testing and User research
