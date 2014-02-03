@@ -53,4 +53,19 @@ We would like the student to start developing this tool for either Linux / Windo
 
 ##Toolkit related ideas
 
-##Testing and User research
+##Testing and Bug fixing
+###Summary:
+We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for testing the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. 
+
+###Skills:
+Ability to follow the code on already existing modules. Basic familiarity of how the BuildmLearn Toolkit functions and good ‘learning from documentation’ skills are required for this tasks. Basic know how of using git, logging issues on gihub is valued. Also, access to one or more android phone/ tablet devices is required to participate in testing on the mobile templates side.
+
+###Details:
+
+**Testing the toolkit** - This would include testing the toolkit on various versions of Windows operating system and various screen resolutions. Trying to create applications for various topics, and using the different mobile templates available in the toolkit. Try the create applications on the simulator available in the toolkit.Check for irregularities in UI and functionality in the whole process of creating an application.
+
+**Testing mobile templates** - This is the second part of testing, the applications generated when testing the toolkit. This is more complex than the toolkit testing as it includes using various automated testing tools available for android application testing. For example, you can write test scripts to check the functionality and UI responsiveness of the application. Any irregularities found should be logged and reported.
+
+**Reporting bugs** - Any irregularities can be flagged as issues and reported to git hub issue management tool. You need to check if the issue has been reported earlier so that to avoid duplicates. If yes, you may add your comments / additional info to the existing bug report. 
+
+**Fixing bugs** - This is the juicy part of the whole task. Based on your skill set take up some bugs that you can fix on the mobile templates. We can assign you some easy ones to start with. Try to get yourself familiarised with the code and fix the bugs. Once done, report them as fixed.. and someone would give them a run of testing.
