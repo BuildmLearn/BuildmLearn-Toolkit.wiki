@@ -15,7 +15,7 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 **'Learn from Map' application (Learn Geography)**
 
-Probable mentor: Pankaj Nathani
+Probable mentor: Neha Dhanwani
 
 In this mobile application, we intended to use the location sensing and map capabilities in smartphones. Basically, the idea is to build an application with map features and introduce a gaming aspect for users to learn geography in a informal environment.
 
