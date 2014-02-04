@@ -58,11 +58,11 @@ For example, one such scripting tool would function in the following way:
 
 We would like the student to start developing this tool for either Linux / Windows platform. If time permits, we would like to support both platforms.
 
-##Testing and Bug fixing
+##Bug fixing
 
 Probable mentor: Ashmita Nigam
 ###Summary:
-We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for testing the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. 
+We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for fixing bugs the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. The bugs are logged on github: https://github.com/BuildmLearn/Toolkit-mobile-templates/issues
 
 ###Skills:
 Ability to follow the code on already existing modules. Basic familiarity of how the BuildmLearn Toolkit functions and good ‘learning from documentation’ skills are required for this tasks. Basic know how of using git, logging issues on gihub is valued. Also, access to one or more android phone/ tablet devices is required to participate in testing on the mobile templates side.
