@@ -13,7 +13,8 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 ###Details:
 
-**Geography application**
+**'Learn from Map' application (Learn Geography)**
+Probable mentor: Pankaj Nathani
 
 In this mobile application, we intended to use the location sensing and map capabilities in smartphones. Basically, the idea is to build an application with map features and introduce a gaming aspect for users to learn geography in a informal environment.
 
@@ -25,6 +26,7 @@ The application could provide options to the user about which region (countries,
 The overall idea is to make it a fun experience for the user while making him learn geography informally.   Please feel free to add more ideas when submitting your proposal.
 
 **Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
+Probable mentor: Pankaj Nathani
 
 In this mobile application, we aim to visualize data from various mobile sensors. 
 
@@ -33,6 +35,7 @@ When the user chooses a sensor / parameter from the available - the live data fr
 
 
 ##Translation Tools
+Probable mentor: Rahul Ahuja
 
 ###Summary:
 We are planning to create some new tools for helping us in translating strings to various languages. Basically, these would be Python scripts that would automate translations. 
@@ -53,6 +56,7 @@ For example, one such scripting tool would function in the following way:
 We would like the student to start developing this tool for either Linux / Windows platform. If time permits, we would like to support both platforms.
 
 ##Testing and Bug fixing
+Probable mentor: Ashmita Nigam
 ###Summary:
 We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for testing the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. 
 
