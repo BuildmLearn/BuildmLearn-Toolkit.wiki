@@ -13,7 +13,7 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 ###Details:
 
-**'Learn from Map' application (Learn Geography)**
+**1. 'Learn from Map' application (Learn Geography)**
 
 Probable mentor: Neha Dhanwani
 
@@ -26,7 +26,7 @@ The application could provide options to the user about which region (countries,
 
 The overall idea is to make it a fun experience for the user while making him learn geography informally.   Please feel free to add more ideas when submitting your proposal.
 
-**Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
+**2. Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
 
 Probable mentor: Pankaj Nathani
 
@@ -35,6 +35,24 @@ In this mobile application, we aim to visualize data from various mobile sensors
 The idea is to have an application which shows a list of all the sensors available in the device. Not only sensors, the list would also show various parameters that can be interpreted from these sensors. For example, elevation, noise and sound, magnetic field and seismic waves. 
 When the user chooses a sensor / parameter from the available - the live data from the sensor (or the calculated parameter value) would be shown to the user. Various visualisations for representing this data would available. The simplest real time visualisation would be various types of 2-D graphs on which the value of sensor data / computed parameter could be plotted against time. 
 
+
+**3. 'Label the diagram'**
+
+Probable mentor: Ashmita Nigam
+
+With this mobile application, we aim to help students to study ‘diagrams' from various science subjects like Science, Physics and Biology.
+
+The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
+
+**4. Tell the time**
+
+Probable mentor: Ashmita Nigam
+
+This mobile application would be useful to teach the kids about time. 
+
+The application would contain different sets of activities to teach time telling and calendars. The application would be able to teach time principles in both 12 hr and 24 hr formats.
+As the application starts, some principles about how to tell the time would be presented. The user can navigate and see these again whenever he desires.
+Once the user is through the basic principles of 'time telling’ he can be riddled. An interactive clock would be displayed and the user would be asked to move hands of the clock to show the desired time. Text to speech can be used along with this to make it more fun for the kids.
 
 ##Translation Tools
 
