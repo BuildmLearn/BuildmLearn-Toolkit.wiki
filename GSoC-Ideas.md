@@ -36,7 +36,7 @@ The idea is to have an application which shows a list of all the sensors availab
 When the user chooses a sensor / parameter from the available - the live data from the sensor (or the calculated parameter value) would be shown to the user. Various visualisations for representing this data would available. The simplest real time visualisation would be various types of 2-D graphs on which the value of sensor data / computed parameter could be plotted against time. 
 
 
-**3. 'Label the diagram'**
+**3. 'Label the diagram' application**
 
 Probable mentor: Ashmita Nigam
 
@@ -44,7 +44,7 @@ With this mobile application, we aim to help students to study ‘diagrams' from
 
 The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
 
-**4. Tell the time**
+**4. 'Tell the time' application**
 
 Probable mentor: Ashmita Nigam
 
