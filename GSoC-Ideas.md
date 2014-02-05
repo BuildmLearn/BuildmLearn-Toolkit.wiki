@@ -44,7 +44,17 @@ With this mobile application, we aim to help students to study ‘diagrams' from
 
 The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
 
-**4. 'Tell the time' application**
+6. ‘Practice handwriting’ application
+
+This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
+
+The application would present letters & words, and allow the kids to trace them. Voice/ Speech warnings would be given instantaneously when the trace is wrong. The kids would be able to restart the trace once they receive the warnings.
+
+As studies indicate, kids are more likely to spend more time practicing this on smartphone / tablets when compared to pen and paper.
+
+To start with, we would use english literals (small, capitals, numerics) and words in this application. However, we would like the application framework to be scalable to other languages as well in the future. Developers thus need to work on a handwriting trace engine that would work for most of the languages, given the boundaries of the shape of the letter / words are known.
+
+**5. 'Tell the time' application**
 
 Probable mentor: Ashmita Nigam
 
