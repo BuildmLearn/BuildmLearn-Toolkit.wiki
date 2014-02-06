@@ -44,7 +44,9 @@ With this mobile application, we aim to help students to study ‘diagrams' from
 
 The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
 
-6. ‘Practice handwriting’ application
+**4. ‘Practice handwriting’ application**
+
+Probable mentor: Pankaj Nathnani
 
 This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
 
