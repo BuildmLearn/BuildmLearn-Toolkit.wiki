@@ -46,7 +46,7 @@ The idea is to have an application that presents diagrams to the user on various
 
 **4. ‘Practice handwriting’ application**
 
-Probable mentor: Pankaj Nathnani
+Probable mentor: Aditi Sharma
 
 This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
 
