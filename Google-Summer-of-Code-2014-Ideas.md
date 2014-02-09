@@ -1,13 +1,13 @@
 BuildmLearn would be applying to participate in [Google Summer of Code 2014 program](https://www.google-melange.com/gsoc/homepage/google/gsoc2014). This page lists some ideas for enhancing the BuildmLearn Toolkit. We suggest the students to submit proposals based on the ideas below. While we are also open to new ideas, the ones listed below fit our roadmap and future development.
 
-Broadly the ideas listed below consists of,
+Broadly the ideas listed below consists the following. Probable mentors are mentioned for each of the idea in the sections they are elaborated below.
 
 1. [Porting the Toolkit to Ubuntu and Mac OS](##wiki-porting-the-toolkit-to-ubuntu-and-mac-os)
 2. [Mobile Application Development](#wiki-mobile-application-development)
 3. [Translation Tools](#wiki-translation-tools)
 4. [Bug fixing](#wiki-bug-fixing)
 
-These topics are elaborated in the sections below.
+Please feel free to connect with the mentors listed about the ideas. Alternatively, we also encourage you to post in our [BuildmLearn google group](https://groups.google.com/forum/#!forum/buildmlearn), the mentors are also active in the group.
 
 ##Porting the Toolkit to Ubuntu and Mac OS
 
