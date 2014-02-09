@@ -1,7 +1,7 @@
 ## What is the BuildmLearn Toolkit?
 The BuildmLearn Toolkit is an easy-to-use program that helps users make mobile apps without any knowledge of application development. The toolkit helps creating mobile application with various functionality and allows teachers to input their custom content. Targeted at teachers, this program helps them make learning fun and engaging through mobile apps.
 
-You can download the BuildmLearn Toolkit here: http://buildmlearn.wordpress.com/download
+You can download the BuildmLearn Toolkit here: http://buildmlearn.org/download
 ## How is the toolkit helpful?
 Mobile phone applications are a great tool for learning as they provide an interactive classroom experience for students. However most teachers lack knowledge in mobile application development and are unable to tap the potential of mobile applications for teaching. BuildmLearn Toolkit provides the bridge that enables teachers to use mobile applications as teaching aids.
 
@@ -14,4 +14,4 @@ Mobile phone applications are a great tool for learning as they provide an inter
 * It also helps customize the learning content for individuals rather than large classrooms
 * The toolkit is free to use and make learning fun and interactive for the students
 
-For more information on how to use BuildmLearn Toolkit, etc. refer to this link: http://buildmlearn.wordpress.com
+For more information on how to use BuildmLearn Toolkit, etc. refer to this link: http://buildmlearn.org
