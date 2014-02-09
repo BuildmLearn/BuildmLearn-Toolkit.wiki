@@ -1,5 +1,7 @@
 BuildmLearn would be applying to participate in [Google Summer of Code 2014 program](https://www.google-melange.com/gsoc/homepage/google/gsoc2014). This page lists some ideas for enhancing the BuildmLearn Toolkit. We suggest the students to submit proposals based on the ideas below. While we are also open to new ideas, the ones listed below fit our roadmap and future development.
 
+> **Note:** Students interested in submitting a proposal to our organisation should read the general instructions on this page: [[Guidance for Students]].
+
 Broadly the ideas listed below consists the following. Probable mentors are mentioned for each of the idea in the sections they are elaborated below.
 
 1. [Porting the Toolkit to Ubuntu and Mac OS](##wiki-porting-the-toolkit-to-ubuntu-and-mac-os)
