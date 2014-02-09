@@ -7,7 +7,7 @@ Broadly the ideas listed below consists the following. Probable mentors are ment
 3. [Translation Tools](#wiki-translation-tools)
 4. [Bug fixing](#wiki-bug-fixing)
 
-Please feel free to connect with the mentors listed about the ideas. Alternatively, we also encourage you to post in our [BuildmLearn google group](https://groups.google.com/forum/#!forum/buildmlearn), the mentors are also active in the group.
+Please feel free to connect with the mentors listed about the ideas. Alternatively, we also encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn), the mentors are also active in the group.
 
 ##Porting the Toolkit to Ubuntu and Mac OS
 
