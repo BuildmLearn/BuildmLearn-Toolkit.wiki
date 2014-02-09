@@ -1,0 +1,35 @@
+This page lists some basic information and important advice for students interested in participating in Google Summer of Code 2014 program under our organization.
+
+If you are reading this page, we assume you are basically aware about the [GSoC FAQs](https://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page) and the [program timelines listed here.](https://www.google-melange.com/gsoc/homepage/google/gsoc2014). We also assume that you have satisfied yourself that you meet the eligibility criteria mentioned at the [program help page](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page). Please get your doubts about eligibility clarified from the Program Admins. We will not be able to assist you with answers to the queries.
+
+##Project ideas
+We have a list of project ideas drafted on [this page](Google-Summer-of-Code-2014-Ideas). With each project idea, we also have names of people who may likely mentor the project during GSoC. In addition to the ideas listed on the above page, we are open to receiving ideas from students trying to solve problems in mobile learning technologies. Especially we are looking forward to see innovative ideas for mobile applications in the Education category.
+
+##Mentors
+As you may already know, mentors would be assigned to each student to guide you through the project and navigate through any hurdles that you may come across. We prefer that the students are to be self-driven and self-motivated. We expect you to be able to undertake independent research on your problems and make efforts to solve them as you communicate with the mentors.
+
+##Communication
+We prefer to communicate using the [BuildmLearn Google Group](https://groups.google.com/forum/#!forum/buildmlearn). You can join the group and introduce yourself and what you are interested in. While introducing yourself, it helps if you provide as much detail as you can - projects you’ve contributed to, links to code repositories, online profiles, etc. It would help us form a better idea of who you are and we may even be able to suggest you the right projects for you. Remember, a large part of GSoC relies on virtual communication - the better we form those bonds, the easier it is to relate to each other. Our mentors will actively respond to any queries that you may have about the project ideas in the Google group.
+
+Please use a meaningful subject when writing to the list. It is tempting to use “GSoC 2014” or, “Suggestions for project”, etc. please refrain from doing this. If you can write out the idea topic in the subject it would be easier for a mentor to quickly respond to your email. For example, 'Porting the toolkit to Ubuntu' is a good subject.
+
+##Project Proposal
+In addition to your communication in the group, a project proposal is what you will be judged upon. It is easier if you start the communication in the group early - ask questions, iterate and revise your proposal and ask for review. This would help ensure that you spend less time on review and iterations when the student proposal submission dates open.
+
+Try to write a clear proposal on what you plan to do, what your project is and what it is not, etc. We do not have a strict format for project proposals, but if you are applying to our organisation, below are the parameters we would like to know:
+
+* A Brief intro about who you are, what you are studying and where are you located
+* Your contact information - include email addresses and IM details
+* Projects that you have worked in the past - links to them
+* What is your project idea? Describe it in detail (either from the [ideas page](Google Summer of Code 2014 Ideas) or come up with your own)
+* Why are you the right person for this task?
+* How many hours are you going to work on this a week? 
+* Do you have other commitments that we should know about? If so, please suggest a way to compensate if it will take much time away from Summer of Code.
+* Are you comfortable working independently under a supervisor or mentor who is just available virtually? 
+* Anything else that is relevant and you wish to mention
+
+We will prefer that students provide daily updates once they start off. This will continue till “pencils down”. Selected students are expected to maintain a blog that is regularly updated.
+
+We would also prefer that project proposals have milestones wherein students would show-off work done - using tools like G+, Google Hangouts, etc. 
+
+Familiarity with git/Github workflows would be good to have.
