@@ -1,6 +1,10 @@
-BuildmLearn would be applying to participate in Google Summer of Code 2014 program. This page lists some ideas for enhancing the BuildmLearn Toolkit. We suggest the students to submit proposals based on the ideas below. While we are also open to new ideas, the ones listed below fit our roadmap and future development.
+BuildmLearn would be applying to participate in [Google Summer of Code 2014 program](https://www.google-melange.com/gsoc/homepage/google/gsoc2014). This page lists some ideas for enhancing the BuildmLearn Toolkit. We suggest the students to submit proposals based on the ideas below. While we are also open to new ideas, the ones listed below fit our roadmap and future development.
 
 Note: We would suggest you to try the toolkit as an end user first before staring to work on any of the ideas.
+
+1. [Mobile Application Development](#wiki-translation-tools)
+2. [Translation Tools](#wiki-translation-tools)
+3. [Bug fixing](#wiki-bug-fixing)
 
 ##Mobile Application Development
 
