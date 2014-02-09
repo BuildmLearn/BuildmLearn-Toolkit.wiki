@@ -2,9 +2,26 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2014 prog
 
 Note: We would suggest you to try the toolkit as an end user first before staring to work on any of the ideas.
 
-1. [Mobile Application Development](#wiki-translation-tools)
+1. [Mobile Application Development](#wiki-mobile-application-development)
 2. [Translation Tools](#wiki-translation-tools)
 3. [Bug fixing](#wiki-bug-fixing)
+
+##Porting BuildmLearn Toolkit to Ubuntu and Mac OS
+
+Probable mentor: Mridula Benjamin, Rahul Ahuja
+
+###Summary:
+The BuildmLearn Toolkit works on all Windows Platforms. We plan to support the toolkit on other popular PC platforms like Linux (Ubuntu & Kubuntu) and Mac OS.
+
+###Skills:
+Basic knowledge of C++ is required. Knowledge and experience of working with Qt projects is desirable. Experience of working on Ubuntu, Kubuntu and Mac OS is a plus.
+
+###Details:
+The BuildmLearn toolkit is developed on with a cross platform development framework viz. Qt. Since Qt is supported on all the popular PC platforms (Windows, Linux and Mac), it is possible to port the toolkit to the non-windows platforms. The porting effort would mainly contain the following to dos:
+
+1. Port the UI - We would like the toolkit experience for the users to be consistent over different platforms. The UI is developed using QtGui modules and is Widget based. The toolkit contains interfaces for various mobile templates. The first part of the porting task is to make sure that all the interfaces work on the target platform. A tricky thing in this part could be to make sure that the UI supports various display resolutions, in other words it shouldn't be just made for one specific screen resolution.
+
+2. Port the business logic / engine - Second up, is the functionality of the toolkit. This would mainly contain decompiling and recompiling an android mobile application. The kind of Qt modules that may be handy here are QProcess and QThread.  
 
 ##Mobile Application Development
 
