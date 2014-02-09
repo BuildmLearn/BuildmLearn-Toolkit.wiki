@@ -1,8 +1,8 @@
 You may find the people involved with the development of BuildmLearn Tookit listed at the [people page](http://buildmlearn.org/people/).
 
-We have a google group where we have discussions related to BuildmLearn. Please feel free to [join](http://groups.google.com/group/buildmlearn) the group. 
+We have a google group where we have discussions related to BuildmLearn. The group consists of developers and other community members / users.
+Please feel free to [join](http://groups.google.com/group/buildmlearn) the group. 
 
-The group consists of developers and other community members / users.
 
 **Click here to join our Google group: [BuildmLearn](http://groups.google.com/group/buildmlearn)**
 
