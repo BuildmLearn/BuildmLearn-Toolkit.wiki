@@ -11,7 +11,7 @@ These topics are elaborated in the sections below.
 
 ##Porting the Toolkit to Ubuntu and Mac OS
 
-Probable mentor: Mridula Benjamin, Rahul Ahuja
+Probable mentor: [Mridula Benjamin](mailto:benjamin.mridula@gmail.com), [Rahul Ahuja](mailto:rahulahujadev@gmail.com)
 
 ###Summary:
 The BuildmLearn Toolkit works on all Windows Platforms. We plan to support the toolkit on other popular PC platforms like Linux (Ubuntu & Kubuntu) and Mac OS.
@@ -39,7 +39,7 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 **1. 'Learn from Map' application (Learn Geography)**
 
-Probable mentor: Neha Dhanwani
+Probable mentor: [Neha Dhanwani](mailto:dhanwanineha@gmail.com)
 
 In this mobile application, we intended to use the location sensing and map capabilities in smartphones. Basically, the idea is to build an application with map features and introduce a gaming aspect for users to learn geography in a informal environment.
 
@@ -52,7 +52,7 @@ The overall idea is to make it a fun experience for the user while making him le
 
 **2. Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
 
-Probable mentor: Pankaj Nathani
+Probable mentor: [Pankaj Nathani](mailto:croozeus@gmail.com)
 
 In this mobile application, we aim to visualize data from various mobile sensors. 
 
@@ -62,7 +62,7 @@ When the user chooses a sensor / parameter from the available - the live data fr
 
 **3. 'Label the diagram' application**
 
-Probable mentor: Ashmita Nigam
+Probable mentor: [Ashmita Nigam](mailto:ashmitan20@gmail.com)
 
 With this mobile application, we aim to help students to study ‘diagrams' from various science subjects like Science, Physics and Biology.
 
@@ -70,7 +70,7 @@ The idea is to have an application that presents diagrams to the user on various
 
 **4. ‘Practice handwriting’ application**
 
-Probable mentor: Aditi Sharma
+Probable mentor: [Aditi Sharma](mailto:aditis_25@yahoo.com)
 
 This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
 
@@ -82,7 +82,7 @@ To start with, we would use english literals (small, capitals, numerics) and wor
 
 **5. 'Tell the time' application**
 
-Probable mentor: Ashmita Nigam
+Probable mentor: [Ashmita Nigam](mailto:ashmitan20@gmail.com)
 
 This mobile application would be useful to teach the kids about time. 
 
@@ -92,7 +92,7 @@ Once the user is through the basic principles of 'time telling’ he can be ridd
 
 ##Translation Tools
 
-Probable mentor: Rahul Ahuja
+Probable mentor: [Rahul Ahuja](mailto:rahulahujadev@gmail.com)
 
 ###Summary:
 We are planning to create some new tools for helping us in translating strings to various languages. Basically, these would be Python scripts that would automate translations. 
@@ -114,7 +114,7 @@ We would like the student to start developing this tool for either Linux / Windo
 
 ##Bug fixing
 
-Probable mentor: Ashmita Nigam
+Probable mentor: [Ashmita Nigam](mailto:ashmitan20@gmail.com)
 ###Summary:
 We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for fixing bugs the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. The bugs are logged on github: https://github.com/BuildmLearn/Toolkit-mobile-templates/issues
 
