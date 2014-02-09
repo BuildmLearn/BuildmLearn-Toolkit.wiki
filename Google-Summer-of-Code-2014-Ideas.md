@@ -6,7 +6,7 @@ Note: We would suggest you to try the toolkit as an end user first before starin
 2. [Translation Tools](#wiki-translation-tools)
 3. [Bug fixing](#wiki-bug-fixing)
 
-##Porting BuildmLearn Toolkit to Ubuntu and Mac OS
+##Porting the Toolkit to Ubuntu and Mac OS
 
 Probable mentor: Mridula Benjamin, Rahul Ahuja
 
