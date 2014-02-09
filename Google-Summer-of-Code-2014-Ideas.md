@@ -2,13 +2,10 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2014 prog
 
 Note: We would suggest you to try the toolkit as an end user first before staring to work on any of the ideas.
 
-[1. Porting the Toolkit to Ubuntu and Mac OS](##wiki-porting-the-toolkit-to-ubuntu-and-mac-os)
-
-[2. Mobile Application Development](#wiki-mobile-application-development)
-
-[3. Translation Tools](#wiki-translation-tools)
-
-[4. Bug fixing](#wiki-bug-fixing)
+1. [Porting the Toolkit to Ubuntu and Mac OS](##wiki-porting-the-toolkit-to-ubuntu-and-mac-os)
+2. [Mobile Application Development](#wiki-mobile-application-development)
+3. [Translation Tools](#wiki-translation-tools)
+4. [Bug fixing](#wiki-bug-fixing)
 
 ##Porting the Toolkit to Ubuntu and Mac OS
 
