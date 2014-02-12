@@ -22,7 +22,7 @@ Try to write a clear proposal on what you plan to do, what your project is and w
 * Your contact information - include email addresses and IM details
 * Projects that you have worked in the past - links to them
 * What is your project idea? Describe it in detail (either from the [ideas page](Google Summer of Code 2014 Ideas) or come up with your own)
-* Why are you the right person for this task?
+* Why are you the right person for this task? Have you worked with us before?
 * How many hours are you going to work on this a week? 
 * Do you have other commitments that we should know about? If so, please suggest a way to compensate if it will take much time away from Summer of Code.
 * Are you comfortable working independently under a supervisor or mentor who is just available virtually? 
