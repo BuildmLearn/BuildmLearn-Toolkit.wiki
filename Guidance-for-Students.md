@@ -19,7 +19,7 @@ In addition to your communication in the group, a project proposal is what you w
 Try to write a clear proposal on what you plan to do, what your project is and what it is not, etc. We do not have a strict format for project proposals, but if you are applying to our organisation, below are the parameters we would like to know:
 
 * A Brief intro about who you are, what you are studying and where are you located
-* Your contact information - include email addresses and IM details
+* Your contact information - include email address, IM details and a contact number in case we need to contact you urgently
 * Projects that you have worked in the past - links to them
 * What is your project idea? Describe it in detail (either from the [ideas page](Google Summer of Code 2014 Ideas) or come up with your own)
 * Why are you the right person for this task? Have you worked with us before?
