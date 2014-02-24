@@ -64,7 +64,7 @@ When the user chooses a sensor / parameter from the available - the live data fr
 
 **3. 'Label the diagram' application**
 
-Probable mentor: [Ashmita Nigam](mailto:ashmitan20@gmail.com)
+Probable mentor: Ashmita Nigam
 
 With this mobile application, we aim to help students to study ‘diagrams' from various science subjects like Science, Physics and Biology.
 
@@ -84,7 +84,7 @@ To start with, we would use english literals (small, capitals, numerics) and wor
 
 **5. 'Tell the time' application**
 
-Probable mentor: [Ashmita Nigam](mailto:ashmitan20@gmail.com)
+Probable mentor: Ashmita Nigam
 
 This mobile application would be useful to teach the kids about time. 
 
@@ -116,7 +116,7 @@ We would like the student to start developing this tool for either Linux / Windo
 
 ##Bug fixing
 
-Probable mentor: [Ashmita Nigam](mailto:ashmitan20@gmail.com)
+Probable mentor: Ashmita Nigam
 ###Summary:
 We have many releases of the toolkit - some of the releases have major updates like addition of new mobile templates and features; while some have incremental updates. We have requirements for fixing bugs the various aspects of our project viz. the toolkit on various computers (various resolutions) and mobile applications on various android devices. The bugs are logged on github: https://github.com/BuildmLearn/Toolkit-mobile-templates/issues
 
