@@ -26,6 +26,7 @@ Try to write a clear proposal on what you plan to do, what your project is and w
 * How many hours are you going to work on this a week? 
 * Do you have other commitments that we should know about? If so, please suggest a way to compensate if it will take much time away from Summer of Code.
 * Are you comfortable working independently under a supervisor or mentor who is just available virtually? 
+* Are you submitting proposals for any other organisations except us? If yes, which orgs have you applied for? 
 * Anything else that is relevant and you wish to mention
 
 We will prefer that students provide daily updates once they start off. This will continue till “pencils down”. Selected students are expected to maintain a blog that is regularly updated.
