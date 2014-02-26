@@ -4,14 +4,14 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2014 prog
 
 Broadly the ideas listed below consists the following. Probable mentors are mentioned for each of the idea in the sections they are elaborated below.
 
-1. [Porting the Toolkit to Ubuntu and Mac OS](#wiki-porting-the-toolkit-to-ubuntu-and-mac-os)
+1. [Porting the Toolkit to Linux and Mac OS](#wiki-porting-the-toolkit-to-linux-and-mac-os)
 2. [Mobile Application Development](#wiki-mobile-application-development)
 3. [Translation Tools](#wiki-translation-tools)
 4. [Bug fixing](#wiki-bug-fixing)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn), the mentors are active in the group.
 
-##Porting the Toolkit to Ubuntu and Mac OS
+##Porting the Toolkit to Linux and Mac OS
 
 Probable mentor: [Mridula Benjamin](https://groups.google.com/forum/#!forum/buildmlearn), [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn)
 
@@ -19,7 +19,7 @@ Probable mentor: [Mridula Benjamin](https://groups.google.com/forum/#!forum/buil
 The BuildmLearn Toolkit works on all Windows Platforms. We plan to support the toolkit on other popular PC platforms like Linux (Ubuntu & Kubuntu) and Mac OS.
 
 ###Skills:
-Basic knowledge of C++ is required. Knowledge and experience of working with Qt projects is desirable. Experience of working on Ubuntu, Kubuntu and Mac OS is a plus.
+Basic knowledge of C++ is required. Knowledge and experience of working with Qt projects is desirable. Experience of working on any Debian Linux distro and Mac OS is a plus.
 
 ###Details:
 The BuildmLearn toolkit is developed on with a cross platform development framework viz. Qt. Since Qt is supported on all the popular PC platforms (Windows, Linux and Mac), it is possible to port the toolkit to the non-windows platforms. The porting effort would mainly contain the following to dos:
