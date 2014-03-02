@@ -36,3 +36,6 @@ We will prefer that students provide daily updates once they start off. This wil
 We would also prefer that project proposals have milestones wherein students would show-off work done - using tools like G+, Google Hangouts, etc. 
 
 Familiarity with git/Github workflows would be good to have.
+
+##Where should I submit the proposal?
+You would be able to submit the proposal on the [google melange website](http://google-melange.com/gsoc/homepage/google/gsoc2014) starting 10th March 2014. Please do not email us your proposals, you need to submit them to google.
