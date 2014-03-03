@@ -13,7 +13,7 @@ Please feel free to connect with the mentors listed about the ideas. We encourag
 
 ##Porting the Toolkit to Linux and Mac OS
 
-Probable mentor: [Mridula Benjamin](https://groups.google.com/forum/#!forum/buildmlearn), [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn)
+Probable mentor: [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn), [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn), [Mridula Benjamin](https://groups.google.com/forum/#!forum/buildmlearn)
 
 ###Summary:
 The BuildmLearn Toolkit works on all Windows Platforms. We plan to support the toolkit on other popular PC platforms like Linux (Ubuntu & Kubuntu) and Mac OS.
@@ -64,7 +64,7 @@ When the user chooses a sensor / parameter from the available - the live data fr
 
 **3. 'Label the diagram' application**
 
-Probable mentor: [Ashmita Nigam](https://groups.google.com/forum/#!forum/buildmlearn)
+Probable mentor: [Ashmita Nigam](https://groups.google.com/forum/#!forum/buildmlearn), [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 With this mobile application, we aim to help students to study ‘diagrams' from various science subjects like Science, Physics and Biology.
 
