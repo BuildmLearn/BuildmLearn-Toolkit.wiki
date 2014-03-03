@@ -84,7 +84,7 @@ To start with, we would use english literals (small, capitals, numerics) and wor
 
 **5. 'Tell the time' application**
 
-Probable mentor: [Avnee](https://groups.google.com/forum/#!forum/buildmlearn)
+Probable mentor: [Avnee Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 This mobile application would be useful to teach the kids about time. 
 
