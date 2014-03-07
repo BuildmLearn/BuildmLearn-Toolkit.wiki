@@ -33,6 +33,8 @@ Try to write a clear proposal on what you plan to do, what your project is and w
 * Have you participated in any previous GSoC programs? If yes, tell us about your experience briefly and if you completed successfully.
 * Anything else that is relevant and you wish to mention.
 
+If you wish - you can request for a review of the draft proposal before submitting to Google. Here are more details on how you can request a review: http://goo.gl/jCEcEv
+
 We will prefer that students provide daily updates once they start off. This will continue till “pencils down”. Selected students are expected to maintain a blog that is regularly updated.
 
 We would also prefer that project proposals have milestones wherein students would show-off work done - using tools like G+, Google Hangouts, etc. 
