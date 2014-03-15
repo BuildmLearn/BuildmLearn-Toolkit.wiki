@@ -31,6 +31,7 @@ Try to write a clear proposal on what you plan to do, what your project is and w
 * Are you comfortable working independently under a supervisor or mentor who is just available virtually? 
 * Are you submitting proposals for any other organisations except us? If yes, which orgs have you applied for? 
 * Have you participated in any previous GSoC programs? If yes, tell us about your experience briefly and if you completed successfully.
+* What is your primary motivation to submit a proposal for this project? Are you interested because you get a stipend as a part of GSoC or would you be interested to develop this project for us even outside GSoC?
 * Anything else that is relevant and you wish to mention.
 
 If you wish - you can request for a review of the draft proposal before submitting to Google. Here are more details on how you can request a review: http://goo.gl/jCEcEv
