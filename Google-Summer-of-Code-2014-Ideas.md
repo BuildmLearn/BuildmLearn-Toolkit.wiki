@@ -1,4 +1,6 @@
-_This page lists project ideas for GSoC 2014, we will soon put up a new page for project ideas for GSoC 2015. Watch this space._
+<_This page lists project ideas for GSoC 2014, we will soon put up a new page for project ideas for GSoC 2015. Watch this space._>
+
+***
 
 BuildmLearn would be applying to participate in [Google Summer of Code 2014 program](https://www.google-melange.com/gsoc/homepage/google/gsoc2014). This page lists some ideas for enhancing the BuildmLearn Toolkit. We suggest the students to submit proposals based on the ideas below. While we are also open to new ideas, the ones listed below fit our roadmap and future development.
 
