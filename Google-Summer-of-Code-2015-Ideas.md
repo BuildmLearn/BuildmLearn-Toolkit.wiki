@@ -1,0 +1,121 @@
+BuildmLearn would be applying to participate in [Google Summer of Code 2015 program](https://www.google-melange.com/gsoc/homepage/google/gsoc2015). This page lists some ideas for enhancing the BuildmLearn Toolkit as well as developing educational mobile apps. We suggest the students to submit proposals based on the ideas below. While we are also open to new ideas, the ones listed below fit our roadmap and future development.
+
+> **Note:** Students interested in submitting a proposal to our organisation should read the general instructions on this page: [[Guidance for Students]].
+
+Broadly the ideas listed below consists the following. Probable mentors are mentioned for each of the idea in the sections they are elaborated below.
+
+1. BuildmLearn Toolkit on Android
+2. New templates for BuildmLearn Toolkit
+3. BuildmLearn Store on Windows Phone or iOS
+4. Educational mobile applications
+
+Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn), the mentors are active in the group.
+
+##BuildmLearn Toolkit on Android
+
+###Summary:
+The BuildmLearn Toolkit is currently a desktop application supporting Linux, Windows and Mac OS platforms. We have been exploring possibilities of developing a version of the toolkit for mobile devices (starting with Android). This task involves developing the BuildmLearn Toolkit application for Android mobile devices.
+
+###Skills:
+Basic knowledge of developing mobile applications on Android is required. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on other popular mobile platforms like Windows Phone or iOS, in addition to Android.
+
+###Details:
+With the current desktop version of BuildmLearn Toolkit, teachers can create mobile applications from the templates available, and have option to either generate an android application (.apk) or publish the application to BuildmLearn Store. We would like to create the same experience on Android devices (including tablet devices)
+
+This effort would mainly contain the following to dos:
+
+1. Developing the basic UI - The UI of the application should be designed and developed keeping in mind different screen sizes (phone and tablet resolutions). This would involve writing two sets of user interface - one for the phone (potrait) and another for the large screen tablet (landscape) devices. The interface would involve the general UI of the toolkit, plus screens flows for each template. The interface should be minimilistic yet easy to use. Placing the right components at the right place for various templates is the key to this task. 
+
+2. Port the business logic / engine - Second up, would be to implement the functionality of the toolkit on Android. This would involve writing logic for decompiling and recompiling android applications on the phone. This task would also include writing functionality to publish (upload) applications to the BuildmLearn store using REST APIs. The APIs for performing store operations will be provided.
+
+3. Developing the Simulator part - The desktop version of BuildmLearn toolkit comes with a built-in simulator to test applications. We would love to add the simulator experience to the mobile version of the toolkit. The source code for template mobile applications is available and ready to be integrated, so this would would rather be straight forward to implement. 
+
+###Where do I start?
+Being well familiar with the desktop version of BuildmLearn toolkit is important if you wish to take up this task. We suggest that you install the desktop version of the toolkit and explore all the functionality that needs to be implemented on a mobile devices. It would be best if you work out wireframes for the user interface of the application as a whole, including templates.
+
+##New templates for BuildmLearn Toolkit
+
+###Summary:
+BuildmLearn Toolkit currently supports four mobile application templates (viz. Basic mLearning, Quiz , Flashcards and Learn Spellings). This task involves writing 3 to 4 new templates (listed below) and integrating them with the toolkit. 
+
+###Skills:
+Basic knowledge of C++ is required. Knowledge and experience of working with Qt projects is desirable. Experience of working on any Debian Linux distro and Mac OS is a plus. Beyond programming knowledge, preference would be given to students who have already explored the toolkit code base. Bonus points to students who can write a sample template to prove their experience with the toolkit source code.
+
+###Details:
+Writing a new template for the toolkit involves two tasks:
+
+Developing the toolkit editor - This involves providing the necessary fields for accepting user input. The user input may vary across different templates. The developer should identify which user inputs need to be implemented and accordingly design and implement the UI of the toolkit editor. We suggest that you refer to the code and design of existing templates before working on the new templates.
+
+Developing the simulator logic - The BuildmLearn Toolkit comes with an inbuilt simulator, which allows users to test mobile applications before generating or publishing them. Each template implements a simulator logic of it's own, in addition to the UI. Please check the simulator of existing templates to get a better idea of how the simulator works. 
+
+Following are the new templates that need to be developed for this task. 
+
+1. Video collection - This template allows the user to create a video collection application. The application generated from this template would list videos added by the user and allow them to be played back - basically providing easy access to a bunch of useful videos on a topic. After choosing this template, the user can add videos urls from various providers like (Youtube, Dailymotion, Vimeo, etc.). The mobile application would then render the videos (with title and description) and provide options for playback and access. 
+
+2. Comprehension - Applications generated by this template, provide a passage to read in given time. Once the passage is read, the application poses some multiple choice questions to answer. The student would graded based on how he answers the questions.
+
+3. Match the following - Applications generated by this template would provide two set of topics. The students needs to match each topic in the first set with one topic in another set. The student would be graded based on how many topics he can match correctly.
+
+4. Dictation The student would be asked to use their headphones and listen to a small passage from their textbooks. As the student listens each sentence they would be required to type in the same in the space provided. The student can adjust the speed of spoken text. Once the passage is written it would be checked for errors such as spellings, punctuations and the user would be graded. The developer needs to take care about punctuations being pronounced by the TTS engine.
+
+_Note: This task doesn't involve developing mobile applications for these templates. The mobile applications would be provided to be integrated with the toolkit. Please note that the simulator that is implemented for these templates should mimic the UI and functionality of the provided applications._
+
+###Where do I start?
+To be able to work on this task the developer needs to be well familiar with the source code of BuildmLearn Toolkit. We suggest that everyone who wishes to apply for this idea, try to compile the source code and explore the source code. Students should atleast go through the source code of exisitng templates in the tookit to get a good idea of how much work would each template involve. If you have more time, try to develop a sample template for the toolkit (along with the simulator logic). Developing a sample template successfully for the toolkit would add bonus points to your proposal.
+
+##BuildmLearn Store on Windows Phone or iOS
+
+###Summary:
+BuildmLearn store is a app store where teachers can submit mobile applications created using BuildmLearn Toolkit. Anyone using the the BuildmLearn store has access to all published applications. Thus, the store is a distribution medium for apps created using the BuildmLearn Toolkit. We already have an alpha version of BuildmLearn store ready on Android. This task involves creating BuildmLearn store on Windows Phone or iOS mobile platforms. 
+
+###Skills:
+Basic knowledge of developing mobile applications on Android is required. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on other popular mobile platforms like Windows Phone or iOS, in addition to Android.
+
+###Details:
+With the current desktop version of BuildmLearn Toolkit, teachers can create mobile applications from the templates available, and have option to either generate an android application (.apk) or publish the application to BuildmLearn Store. We would like to create the same experience on Android devices (including tablet devices)
+
+This effort would mainly contain the following to dos:
+
+1. Developing the basic UI - The UI of the application should be designed and developed keeping in mind different screen sizes (phone and tablet resolutions). This would involve writing two sets of user interface - one for the phone (potrait) and another for the large screen tablet (landscape) devices. The interface would involve the general UI of the toolkit, plus screens flows for each template. The interface should be minimilistic yet easy to use. Placing the right components at the right place for various templates is the key to this task. 
+
+2. Port the business logic / engine - Second up, would be to implement the functionality of the toolkit on Android. This would involve writing logic for decompiling and recompiling android applications on the phone. This task would also include writing functionality to publish (upload) applications to the BuildmLearn store using REST APIs. The APIs for performing store operations will be provided.
+
+3. Developing the Simulator part - The desktop version of BuildmLearn toolkit comes with a built-in simulator to test applications. We would love to add the simulator experience to the mobile version of the toolkit. The source code for template mobile applications is available and ready to be integrated, so this would would rather be straight forward to implement. 
+
+###Where do I start?
+Being well familiar with the desktop version of BuildmLearn toolkit is important if you wish to take up this task. We suggest that you install the desktop version of the toolkit and explore all the functionality that needs to be implemented on a mobile devices. It would be best if you work out wireframes for the user interface of the application as a whole, including templates.
+
+##Educational Mobile Applications
+
+###Summary:
+We are looking to develop several educational mobile applications on various platforms, and make them available freely on various mobile app stores. Some of these ideas are listed below. 
+We are also looking for some interesting ideas to create mLearning applications, if students have ideas of their own and wish to submit their own proposals, we would welcome this as well. 
+
+###Skills:
+To get selected for this, it is good to have some knowledge of mobile application development in one or more of these platforms: Android, Windows Phone, iPhone, or HTML5 web platform. 
+
+###Details:
+
+**1. Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
+
+In this mobile application, we aim to visualize data from various mobile sensors. 
+
+The idea is to have an application which shows a list of all the sensors available in the device. Not only sensors, the list would also show various parameters that can be interpreted from these sensors. For example, elevation, noise and sound, magnetic field and seismic waves. 
+When the user chooses a sensor / parameter from the available - the live data from the sensor (or the calculated parameter value) would be shown to the user. Various visualisations for representing this data would available. The simplest real time visualisation would be various types of 2-D graphs on which the value of sensor data / computed parameter could be plotted against time. 
+
+
+**2. 'Label the diagram' application**
+
+With this mobile application, we aim to help students to study ‘diagrams' from various science subjects like Science, Physics and Biology.
+
+The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
+
+**3. ‘Practice handwriting’ application**
+
+This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
+
+The application would present letters & words, and allow the kids to trace them. Voice/ Speech warnings would be given instantaneously when the trace is wrong. The kids would be able to restart the trace once they receive the warnings.
+
+As studies indicate, kids are more likely to spend more time practicing this on smartphone / tablets when compared to pen and paper.
+
+To start with, we would use english literals (small, capitals, numerics) and words in this application. However, we would like the application framework to be scalable to other languages as well in the future. Developers thus need to work on a handwriting trace engine that would work for most of the languages, given the boundaries of the shape of the letter / words are known.
