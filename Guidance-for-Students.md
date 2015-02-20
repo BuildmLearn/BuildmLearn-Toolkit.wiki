@@ -1,9 +1,9 @@
-This page lists some basic information and important advice for students interested in participating in Google Summer of Code 2014 program under our organization.
+This page lists some basic information and important advice for students interested in participating in Google Summer of Code 2015 program under our organization.
 
-If you are reading this page, we assume you are basically aware about the [GSoC FAQs](https://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page) and the [program timelines listed here.](https://www.google-melange.com/gsoc/homepage/google/gsoc2014). We also assume that you have satisfied yourself that you meet the eligibility criteria mentioned at the [program help page](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page). Please get your doubts about eligibility clarified from the Program Admins. We will not be able to assist you with answers to the queries.
+If you are reading this page, we assume you are basically aware about the [GSoC FAQs](https://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page) and the [program timelines listed here.](https://www.google-melange.com/gsoc/homepage/google/gsoc2015). We also assume that you have satisfied yourself that you meet the eligibility criteria mentioned at the [program help page](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page). Please get your doubts about eligibility clarified from the Program Admins. We will not be able to assist you with answers to the queries.
 
 ##Project ideas
-We have a list of project ideas drafted on [this page](Google-Summer-of-Code-2014-Ideas). With each project idea, we also have names of people who may likely mentor the project during GSoC. In addition to the ideas listed on the above page, we are open to receiving ideas from students trying to solve problems in mobile learning technologies. Especially we are looking forward to see innovative ideas for mobile applications in the Education category.
+We have a list of project ideas drafted on [this page](Google-Summer-of-Code-2015-Ideas). With each project idea, we also have names of people who may likely mentor the project during GSoC. In addition to the ideas listed on the above page, we are open to receiving ideas from students trying to solve problems in mobile learning technologies. Especially we are looking forward to see innovative ideas for mobile applications in the Education category.
 
 ##Mentors
 As you may already know, mentors would be assigned to each student to guide you through the project and navigate through any hurdles that you may come across. We prefer that the students are to be self-driven and self-motivated. We expect you to be able to undertake independent research on your problems and make efforts to solve them as you communicate with the mentors.
@@ -43,4 +43,4 @@ We would also prefer that project proposals have milestones wherein students wou
 Familiarity with git/Github workflows would be good to have.
 
 ##Where should I submit the proposal?
-You would be able to submit the proposal on the [google melange website](http://google-melange.com/gsoc/homepage/google/gsoc2014) starting 10th March 2014. Please do not email us your proposals, you need to submit them to google.
+You would be able to submit the proposal on the [google melange website](http://google-melange.com/gsoc/homepage/google/gsoc2015) starting 16th March 2015. Please do not email us your proposals, you need to submit them to google.
