@@ -32,6 +32,13 @@ This effort would mainly contain the following to dos:
 
 * Developing the simulator part - The desktop version of BuildmLearn toolkit comes with a built-in simulator to test applications. We would love to add the simulator experience to the mobile version of the toolkit. The source code for template mobile applications is available and ready to be integrated, so this would would rather be straight forward to implement. 
 
+###Expected result:
+We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimalist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
+
+The second version of the version is expected close to final evaluation period. This version of the application would have the simulator logic developed and integrated. Moreover, this version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape by final evaluation.
+
+The final goal for this project is to publish the BuildmLearn Toolkit Android application to Google Play store by the end of GSoC.
+
 ###Where do I start?
 Being well familiar with the desktop version of BuildmLearn toolkit is important if you wish to take up this task. We suggest that you install the desktop version of the toolkit and explore all the functionality that needs to be implemented on mobile devices. It would be best if you work out wireframes for the user interface of the application as a whole, including templates.
 
@@ -64,6 +71,13 @@ Following are the new templates that need to be developed for this task.
 
 _Note: This task doesn't involve developing mobile applications for these templates. The mobile applications would be provided to be integrated with the toolkit. Please note that the simulator that is implemented for these templates should mimic the UI and functionality of the provided applications._
 
+###Expected result:
+Ideally, we expect that the student who is accepted for this task is able to finish writing all four templates for the toolkit as an end product. 
+
+By mid-term evaluations, we expect the student to be well familiar with the code base of the toolkit and finish writing two templates. The templates written should be well tested and integrated into the toolkit source code. By final evaluation, we expect the student to work on the other two templates. The student should also fix any reported bugs regarding the features implemented by him/her. 
+
+The final goal of this task is develop the aforementioned 4 templates, deliver code and release builds of BuildmLearn Toolkit for Windows, Linux (and Mac OS, if possible) platforms.  We would also like the student to work on the design and code level documentation for the new templates, which should be in good shape by final evaluation.
+
 ###Where do I start?
 To be able to work on this task the developer needs to be well familiar with the source code of BuildmLearn Toolkit. We suggest that everyone who wishes to apply for this idea, try to compile the source code and explore the source code. Students should at least go through the source code of existing templates in the toolkit to get a good idea of how much work would each template involve. If you have more time, try to develop a sample template for the toolkit (along with the simulator logic). Developing a sample template successfully for the toolkit would add bonus points to your proposal.
 
@@ -86,7 +100,12 @@ This effort would mainly contain the following to dos:
 
 * Port the business logic / engine - Second up, would be to implement the functionality of the toolkit on Android. This would involve writing logic for decompiling and recompiling android applications on the phone. This task would also include writing functionality to publish (upload) applications to the BuildmLearn store using REST APIs. The APIs for performing store operations will be provided.
 
-* Developing the Simulator part - The desktop version of BuildmLearn toolkit comes with a built-in simulator to test applications. We would love to add the simulator experience to the mobile version of the toolkit. The source code for template mobile applications is available and ready to be integrated, so this would would rather be straight forward to implement. 
+###Expected result:
+We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimilist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
+
+The second version of the version is expected close to final evaluation period. This version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape by final evaluation.
+
+The final goal for this project is to publish the BuildmLearn App store WP/iOS application to App store by the end of GSoC.
 
 ###Where do I start?
 Being well familiar with the desktop version of BuildmLearn toolkit is important if you wish to take up this task. We suggest that you install the desktop version of the toolkit and explore all the functionality that needs to be implemented on mobile devices. It would be best if you work out wireframes for the user interface of the application as a whole, including templates.
@@ -127,3 +146,15 @@ The application would present letters & words, and allow the kids to trace them.
 As studies indicate, kids are more likely to spend more time practicing this on smartphone / tablets when compared to pen and paper.
 
 To start with, we would use english literals (small, capitals, numerics) and words in this application. However, we would like the application framework to be scalable to other languages as well in future. Developers thus need to work on a handwriting trace engine that would work for most of the languages, given the boundaries of the shape of the letter / words are known.
+
+
+###Expected result:
+We expect that the student is able to deliver the selected application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimalist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
+
+The second version of the version is expected close to final evaluation period. This version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape by final evaluation.
+
+The final goal for this project is to publish the selected mobile application to Google Play /App store by the end of GSoC.
+
+###Where do I start?
+
+We recommend that students should first choose one of the applications (from the above list) that interests them the most. Once the students have selected an application, the next step would be to create wireframes / mockups for them. Students may also want to research on various aspects of the application and come up with a plan of action to develop them. It is also recommended that students go through the application development guidelines of the platform they wish to develop the application for. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
