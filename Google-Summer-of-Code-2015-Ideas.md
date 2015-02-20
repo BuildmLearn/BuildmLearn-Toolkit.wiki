@@ -76,7 +76,7 @@ Ideally, we expect that the student who is accepted for this task is able to fin
 
 By mid-term evaluations, we expect the student to be well familiar with the code base of the toolkit and finish writing two templates. The templates written should be well tested and integrated into the toolkit source code. By final evaluation, we expect the student to work on the other two templates. The student should also fix any reported bugs regarding the features implemented by him/her. 
 
-The final goal of this task is develop the aforementioned 4 templates, deliver code and release builds of BuildmLearn Toolkit for Windows, Linux (and Mac OS, if possible) platforms.  We would also like the student to work on the design and code level documentation for the new templates, which should be in good shape by final evaluation.
+The final goal of this task is to develop the aforementioned 4 templates, deliver code and release builds of BuildmLearn Toolkit for Windows, Linux (and Mac OS, if possible) platforms.  We would also like the student to work on the design and code level documentation for the new templates, which should be in good shape by final evaluation.
 
 ###Where do I start?
 To be able to work on this task the developer needs to be well familiar with the source code of BuildmLearn Toolkit. We suggest that everyone who wishes to apply for this idea, try to compile the source code and explore the source code. Students should at least go through the source code of existing templates in the toolkit to get a good idea of how much work would each template involve. If you have more time, try to develop a sample template for the toolkit (along with the simulator logic). Developing a sample template successfully for the toolkit would add bonus points to your proposal.
@@ -92,13 +92,15 @@ BuildmLearn store is a app store where teachers can submit mobile applications c
 Basic knowledge of developing mobile applications on Android is required. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on other popular mobile platforms like Windows Phone or iOS, in addition to Android.
 
 ###Details:
-With the current desktop version of BuildmLearn Toolkit, teachers can create mobile applications from the templates available, and have option to either generate an android application (.apk) or publish the application to BuildmLearn Store. We would like to create the same experience on Android devices (including tablet devices).
+BuildmLearn store would be a mobile application which would have the features of an app store. Users of BuildmLearn store would be able to a) see the list of applications available b) browse various apps on the store by categories and c) install applications from the store.
 
 This effort would mainly contain the following to dos:
 
-* Developing the basic UI - The UI of the application should be designed and developed keeping in mind different screen sizes (phone and tablet resolutions). This would involve writing two sets of user interface - one for the phone (potrait) and another for the large screen tablet (landscape) devices. The interface would involve the general UI of the toolkit, plus screens flows for each template. The interface should be minimilistic yet easy to use. Placing the right components at the right place for various templates is the key to this task. 
+* Fetch data using REST APIs - The data to be rendered on the store would be made available by REST APIs in XML format. Modules need to be developed to fetch this XML data via HTTP GET requests and XML parsing logic needs to be written. The parsing should be done on another thread and not block the UI of the application.
 
-* Port the business logic / engine - Second up, would be to implement the functionality of the toolkit on Android. This would involve writing logic for decompiling and recompiling android applications on the phone. This task would also include writing functionality to publish (upload) applications to the BuildmLearn store using REST APIs. The APIs for performing store operations will be provided.
+* Developing the UI - The UI of the application should be designed and developed keeping in mind different screen sizes (phone and tablet resolutions). This would involve writing two sets of user interface - one for the phone (portrait) and another for the large screen tablet (landscape) devices. 
+
+The interface would involve screens for a) listing apps with a thumbnail images b) checking out details of an application c) listing apps of installed applications d) browsing the categories on the store. 
 
 ###Expected result:
 We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimilist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
