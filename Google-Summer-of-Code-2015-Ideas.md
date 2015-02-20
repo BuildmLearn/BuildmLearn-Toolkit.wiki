@@ -15,6 +15,8 @@ Please feel free to connect with the mentors listed about the ideas. We encourag
 
 **Probable Mentor:** Pankaj Nathani (croozeus AT gmail DOT com)
 
+**Difficulty Level:** Intermediate
+
 ###Summary:
 The BuildmLearn Toolkit is currently a desktop application supporting Linux, Windows and Mac OS platforms. We have been exploring possibilities of developing a version of the toolkit for mobile devices (starting with Android). This task involves developing the BuildmLearn Toolkit application for Android mobile devices.
 
@@ -45,6 +47,8 @@ Being well familiar with the desktop version of BuildmLearn toolkit is important
 ##2. New Templates for BuildmLearn Toolkit
 
 **Probable Mentor:** Rahul Ahuja (rahulahujadev AT gmail DOT com), Mridula Benjamin (benjamin.mridula AT gmail DOT com)
+
+**Difficulty Level:** Intermediate
 
 ###Summary:
 BuildmLearn Toolkit currently supports four mobile application templates (viz. Basic mLearning, Quiz , Flashcards and Learn Spellings). This task involves writing 3 to 4 new templates (listed below) and integrating them with the toolkit. 
@@ -85,6 +89,8 @@ To be able to work on this task the developer needs to be well familiar with the
 
 **Probable Mentor:** Neha Dhanwani (dhanwanineha AT gmail DOT com)
 
+**Difficulty Level:** Easy
+
 ###Summary:
 BuildmLearn store is a app store where teachers can submit mobile applications created using BuildmLearn Toolkit. Anyone using the the BuildmLearn store has access to all published applications. Thus, the store is a distribution medium for apps created using the BuildmLearn Toolkit. We already have an alpha version of BuildmLearn store ready on Android. This task involves creating BuildmLearn store on Windows Phone or iOS mobile platforms. 
 
@@ -115,6 +121,8 @@ Being well familiar with the desktop version of BuildmLearn toolkit is important
 ##4. Educational Mobile Applications
 
 **Probable Mentor:** Aditi Sharma (aditis_25 AT yahoo DOT com), Avnee Nathani (avnee.nathani AT gmail DOT com)
+
+**Difficulty Level:** Easy
 
 ###Summary:
 We are looking to develop several educational mobile applications on various platforms and make them available on various mobile app stores. Some of these ideas are listed below. 
