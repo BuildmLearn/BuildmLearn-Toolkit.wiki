@@ -6,7 +6,7 @@ Broadly, the ideas listed below consists of the following. Probable mentors are 
 
 1. [BuildmLearn Toolkit on Android](#1-buildmlearn-toolkit-on-android)
 2. [New Templates for BuildmLearn Toolkit](#2-new-templates-for-buildmlearn-toolkit)
-3. [BuildmLearn App Store on Windows Phone or iOS](#3-buildmlearn-store-on-windows-phone-or-ios)
+3. [BuildmLearn App Store on Windows Phone or iOS](#3-buildmlearn-app-store-on-windows-phone-or-ios)
 4. [Educational mobile applications](#4-educational-mobile-applications)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn); the mentors are active in the group.
