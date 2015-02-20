@@ -4,10 +4,10 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2015 prog
 
 Broadly the ideas listed below consists the following. Probable mentors are mentioned for each of the idea in the sections they are elaborated below.
 
-1. BuildmLearn Toolkit on Android
-2. New templates for BuildmLearn Toolkit
-3. BuildmLearn Store on Windows Phone or iOS
-4. Educational mobile applications
+1. [BuildmLearn Toolkit on Android](#buildmlearn-toolkit-on-android)
+2. [New templates for BuildmLearn Toolkit](#new-templates-for-buildmlearn-toolkit)
+3. [BuildmLearn Store on Windows Phone or iOS](#buildmlearn-store-on-windows-phone-or-ios)
+4. [Educational mobile applications](#educational-mobile-applications)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn), the mentors are active in the group.
 
