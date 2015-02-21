@@ -133,21 +133,13 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 ###Details:
 
-**(i) Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
-
-In this mobile application, we aim to visualize data from various mobile sensors. 
-
-The idea is to have an application which shows a list of all the sensors available in the device. Not only sensors, the list would also show various parameters that can be interpreted from these sensors. For example, elevation, noise and sound, magnetic field and seismic waves. 
-When the user chooses a sensor / parameter from the available - the live data from the sensor (or the calculated parameter value) would be shown to the user. Various visualisations for representing this data would available. The simplest real time visualisation would be various types of 2-D graphs on which the value of sensor data / computed parameter could be plotted against time. 
-
-
-**(ii) 'Label the diagram' application**
+**(i) 'Label the diagram' application**
 
 With this mobile application, we aim to help students to study ‘diagrams' from various subjects like Science, Physics and Biology.
 
 The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
 
-**(iii) ‘Practice handwriting’ application**
+**(ii) ‘Practice handwriting’ application**
 
 This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
 
@@ -157,6 +149,12 @@ As studies indicate, kids are more likely to spend more time practicing this on 
 
 To start with, we would use english literals (small, capitals, numerics) and words in this application. However, we would like the application framework to be scalable to other languages as well in future. Developers thus need to work on a handwriting trace engine that would work for most of the languages, given the boundaries of the shape of the letter / words are known.
 
+**(iii) Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
+
+In this mobile application, we aim to visualize data from various mobile sensors. 
+
+The idea is to have an application which shows a list of all the sensors available in the device. Not only sensors, the list would also show various parameters that can be interpreted from these sensors. For example, elevation, noise and sound, magnetic field and seismic waves. 
+When the user chooses a sensor / parameter from the available - the live data from the sensor (or the calculated parameter value) would be shown to the user. Various visualisations for representing this data would available. The simplest real time visualisation would be various types of 2-D graphs on which the value of sensor data / computed parameter could be plotted against time. 
 
 ###Expected result:
 We expect that the student is able to deliver the selected application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimalist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
