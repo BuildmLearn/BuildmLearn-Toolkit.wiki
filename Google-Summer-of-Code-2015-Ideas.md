@@ -122,7 +122,7 @@ Being well familiar with the desktop version of BuildmLearn toolkit is important
 
 **Probable Mentor:** Aditi Sharma (aditis_25 AT yahoo DOT com), Avnee Nathani (avnee.nathani AT gmail DOT com)
 
-**Difficulty Level:** Easy
+**Difficulty Level:** Mentioned against each mobile application
 
 ###Summary:
 We are looking to develop several educational mobile applications on various platforms and make them available on various mobile app stores. Some of these ideas are listed below. 
@@ -135,11 +135,17 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 **(i) 'Label the diagram' application**
 
+Difficulty Level: Advanced
+
 With this mobile application, we aim to help students to study ‘diagrams' from various subjects like Science, Physics and Biology.
 
 The idea is to have an application that presents diagrams to the user on various subject topics. There would be a box containing set of words. The user needs to drag and drop the words to the right place in the diagram, so as to label part diagram. Score would be incremented when labelled correctly; also a short info regarding the label would be displayed.
 
+We will be looking at creative user interfaces that easily solve the purpose of labelling the diagrams. The application would be preloaded with several diagrams to start with. Possibilities of allowing adding more diagrams through an update should be implemented.
+
 **(ii) ‘Practice handwriting’ application**
+
+Difficulty Level: Intermediate to Advanced 
 
 This mobile application is helpful to children who are learning how to write, by allowing them to practice their handwriting skills.
 
@@ -151,9 +157,12 @@ To start with, we would use english literals (small, capitals, numerics) and wor
 
 **(iii) Application to measure sensor data and various parameters - elevation, noise and sound, distance, magnetic field and seismic waves**
 
+Difficulty Level: Easy
+
 In this mobile application, we aim to visualize data from various mobile sensors. 
 
 The idea is to have an application which shows a list of all the sensors available in the device. Not only sensors, the list would also show various parameters that can be interpreted from these sensors. For example, elevation, noise and sound, magnetic field and seismic waves. 
+
 When the user chooses a sensor / parameter from the available - the live data from the sensor (or the calculated parameter value) would be shown to the user. Various visualisations for representing this data would available. The simplest real time visualisation would be various types of 2-D graphs on which the value of sensor data / computed parameter could be plotted against time. 
 
 ###Expected result:
