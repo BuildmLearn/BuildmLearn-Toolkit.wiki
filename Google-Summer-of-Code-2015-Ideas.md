@@ -13,7 +13,7 @@ Please feel free to connect with the mentors listed about the ideas. We encourag
 
 ##1. BuildmLearn Toolkit on Android
 
-**Probable Mentor:** Pankaj Nathani (croozeus AT gmail DOT com)
+**Probable Mentor:** [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Intermediate
 
@@ -46,7 +46,7 @@ Being well familiar with the desktop version of BuildmLearn toolkit is important
 
 ##2. New Templates for BuildmLearn Toolkit
 
-**Probable Mentor:** Rahul Ahuja (rahulahujadev AT gmail DOT com), Mridula Benjamin (benjamin.mridula AT gmail DOT com)
+**Probable Mentor:** [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn), [Mridula Benjamin](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Intermediate
 
@@ -87,7 +87,7 @@ To be able to work on this task the developer needs to be well familiar with the
 
 ##3. BuildmLearn App Store on Windows Phone or iOS
 
-**Probable Mentor:** Neha Dhanwani (dhanwanineha AT gmail DOT com)
+**Probable Mentor:** [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Easy
 
@@ -120,7 +120,7 @@ Being well familiar with the desktop version of BuildmLearn toolkit is important
 
 ##4. Educational Mobile Applications
 
-**Probable Mentor:** Aditi Sharma (aditis_25 AT yahoo DOT com), Avnee Nathani (avnee.nathani AT gmail DOT com)
+**Probable Mentor:** [Aditi Sharma](https://groups.google.com/forum/#!forum/buildmlearn), [Avnee Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Mentioned against each mobile application
 
