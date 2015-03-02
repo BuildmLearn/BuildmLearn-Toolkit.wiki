@@ -15,6 +15,9 @@ Please use a meaningful subject when writing to the list. It is tempting to use 
 
 Please be patient after emailing in the group, it may take us some time to get back to you. We are receiving a lot of emails from students and trying to reply as soon as we can. It would help if you can check the group if similar questions have been asked earlier; chances are that someone has already asked what you want. 
 
+##Self Help
+Though we encourage students asking questions about the ideas and get clarity, we prefer you do not ask questions that have already been asked and answered in the mailing list. Please check the existing questions before asking your own, it is very likely that someone has already asked the same question. We prefer students who are self driven right from the start.
+
 ##Project Proposal
 In addition to your communication in the group, a project proposal is what you will be judged upon. It is easier if you start the communication in the group early - ask questions, iterate and revise your proposal and ask for review. This would help ensure that you spend less time on review and iterations when the student proposal submission dates open.
 
