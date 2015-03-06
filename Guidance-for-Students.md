@@ -43,5 +43,7 @@ We would also prefer that project proposals have milestones wherein students wou
 
 Familiarity with git/Github workflows would be good to have.
 
+If you wish - you can request for a review of the draft proposal before submitting to Google. This is only if you are ready with your proposal early enough. Here are more details on how you can request a review: http://goo.gl/kya0yN
+
 ##Where should I submit the proposal?
 You would be able to submit the proposal on the [google melange website](http://google-melange.com/gsoc/homepage/google/gsoc2015) starting 16th March 2015. Please do not email us your proposals, you need to submit them to google.
