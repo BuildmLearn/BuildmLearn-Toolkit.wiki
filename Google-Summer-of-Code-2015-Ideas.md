@@ -2,7 +2,7 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2015 prog
 
 > **Note:** Students interested in submitting a proposal to our organisation should read the general instructions on this page: [[Guidance for Students]].
 
-Broadly, the ideas listed below consists of the following. Probable mentors are mentioned for each of the idea in the sections which are elaborated below.
+Broadly, the ideas listed below consists of the following. Probable mentors are mentioned for each of the ideas in the sections which are elaborated below.
 
 1. [BuildmLearn Toolkit on Android](#1-buildmlearn-toolkit-on-android)
 2. [New Templates for BuildmLearn Toolkit](#2-new-templates-for-buildmlearn-toolkit)
@@ -24,22 +24,22 @@ The BuildmLearn Toolkit is currently a desktop application supporting Linux, Win
 Basic knowledge of developing mobile applications on Android is required. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on other popular mobile platforms like Windows Phone or iOS, in addition to Android.
 
 ###Details:
-With the current desktop version of BuildmLearn Toolkit, teachers can create mobile applications from the templates available, and have option to either generate an android application (.apk) or publish the application to BuildmLearn Store. We would like to create the same experience on Android devices (including tablet devices).
+With the current desktop version of BuildmLearn Toolkit, teachers can create mobile applications from the templates available and have option to either generate an android application (.apk) or publish the application to BuildmLearn Store. We would like to create the same experience on Android devices (including tablet devices).
 
-This effort would mainly contain the following to dos:
+This effort would mainly contain the following todos:
 
-* Developing the basic UI - The UI of the application should be designed and developed keeping in mind different screen sizes (phone and tablet resolutions). This would involve writing two sets of user interface - one for the phone (potrait) and another for the large screen tablet (landscape) devices. The interface would involve the general UI of the toolkit, plus screens flows for each template. The interface should be minimilistic yet easy to use. Placing the right components at the right place for various templates is the key to this task. 
+* Developing the basic UI - The UI of the application should be designed and developed keeping in mind different screen sizes (phone and tablet resolutions). This would involve writing two sets of user interface - one for the phone (portrait) and another for the large screen tablet (landscape) devices. The interface would involve the general UI of the toolkit, plus screens flow for each template. The interface should be minimalistic yet easy to use. Placing the right components at the right place for various templates is the key to this task. 
 
 * Port the business logic / engine - Second up, would be to implement the functionality of the toolkit on Android. This would involve writing logic for decompiling and recompiling android applications on the phone. This task would also include writing functionality to publish (upload) applications to the BuildmLearn store using REST APIs. The APIs for performing store operations will be provided.
 
-* Developing the simulator part - The desktop version of BuildmLearn toolkit comes with a built-in simulator to test applications. We would love to add the simulator experience to the mobile version of the toolkit. The source code for template mobile applications is available and ready to be integrated, so this would would rather be straight forward to implement. 
+* Developing the simulator part - The desktop version of BuildmLearn toolkit comes with a built-in simulator to test applications. We would love to add the simulator experience to the mobile version of the toolkit. The source code for template mobile applications is available and ready to be integrated, so this would rather be straight forward to implement. 
 
 ###Expected result:
-We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimalist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
+We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see the midterm evaluation period. This version of the application should have minimalist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
 
-The second version of the version is expected close to final evaluation period. This version of the application would have the simulator logic developed and integrated. Moreover, this version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape by final evaluation.
+The second version of the version is expected close to final evaluation period. This version of the application would have the simulator logic developed and integrated. Moreover, this version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape for final evaluation.
 
-The final goal for this project is to publish the BuildmLearn Toolkit Android application to Google Play store by the end of GSoC.
+The final goal of this project is to publish the BuildmLearn Toolkit Android application to Google Play store by the end of GSoC.
 
 ###Where do I start?
 Being well familiar with the desktop version of BuildmLearn toolkit is important if you wish to take up this task. We suggest that you install the desktop version of the toolkit and explore all the functionality that needs to be implemented on mobile devices. It would be best if you work out wireframes for the user interface of the application as a whole, including templates.
@@ -51,10 +51,10 @@ Being well familiar with the desktop version of BuildmLearn toolkit is important
 **Difficulty Level:** Intermediate
 
 ###Summary:
-BuildmLearn Toolkit currently supports four mobile application templates (viz. Basic mLearning, Quiz , Flashcards and Learn Spellings). This task involves writing 3 to 4 new templates (listed below) and integrating them with the toolkit. 
+BuildmLearn Toolkit currently supports four mobile application templates (viz. Basic mLearning, Quiz, Flashcards and Learn Spellings). This task involves writing 3 to 4 new templates (listed below) and integrating them with the toolkit. 
 
 ###Skills:
-Basic knowledge of C++ is required. Knowledge and experience of working with Qt projects is desirable. Experience of working on any Debian Linux distro and Mac OS is a plus. Beyond programming knowledge, preference would be given to students who have already explored the toolkit code base. Bonus points to students who can write a sample template to prove their experience with the toolkit source code.
+Basic knowledge of C++ is required. Knowledge and experience of working with Qt projects are desirable. Experience of working on any Debian Linux distro and Mac OS is a plus. Beyond programming knowledge, preference would be given to students who have already explored the toolkit code base. Bonus points to students who can write a sample template to prove their experience with the toolkit source code.
 
 ###Details:
 Writing a new template for the toolkit involves two tasks:
@@ -174,4 +174,4 @@ The final goal for this project is to publish the selected mobile application to
 
 ###Where do I start?
 
-We recommend that students should first choose one of the applications (from the above list) that interests them the most. Once the students have selected an application, the next step would be to create wireframes / mockups for them. Students may also want to research on various aspects of the application and come up with a plan of action to develop them. It is also recommended that students go through the application development guidelines of the platform they wish to develop the application for. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
+We recommend that students should first choose one of the applications (from the above list) that interests them the most. Once the students have selected an application, the next step would be to create wireframes / mockups for them. Students may also want to research on various aspects of the application and come up with a plan of action to develop them. It is also recommended that students go through the application development guidelines of the platform they wish to develop the application for. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.### 
