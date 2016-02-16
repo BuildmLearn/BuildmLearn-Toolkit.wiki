@@ -47,7 +47,7 @@ We expect that the student is able to complete the development of template appli
 The final goal of this project is to release a new version of BuildmLearn Toolkit with the above four templates by the end of GSoC.
 
 ###Where do I start?
-Being well familiar with the BuildmLearn toolkit application is important if you wish to take up this task. We suggest that students install the application (available in Google Play store(https://play.google.com/store/apps/details?id=org.buildmlearn.toolkit)) and explore the functionality of the exiting templates. Moreover, you may also try to fork the exisiting source code of the application, compile it and try fixing any open issues on GitHub for the application.
+Being well familiar with the BuildmLearn toolkit application is important if you wish to take up this task. We suggest that students install the application (available in [Google Play store](https://play.google.com/store/apps/details?id=org.buildmlearn.toolkit)) and explore the functionality of the exiting templates. Moreover, you may also try to fork the exisiting source code of the application, compile it and try fixing any open issues on GitHub for the application.
 
 
 ##2. Indic Language Input Tool (ILIT) for Android
