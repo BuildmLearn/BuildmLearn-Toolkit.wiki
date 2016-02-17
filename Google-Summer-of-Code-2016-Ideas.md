@@ -60,7 +60,7 @@ Being well familiar with the BuildmLearn toolkit application is important if you
 Today, the available keypads for Indic language input are limited. Besides, using existing solutions for typing in one's native language is tedious. We are looking to develop an easy-to-use Android keypad which makes typing in Indic languages really easy.
 
 ###Skills:
-Understanding how indian languages are structured (vowels, consonants, consonant conjuncts) is important if you wish to apply for this project. Deep understanding of mobile application development on Android. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on a virtual keyboard on Android.
+Understanding how languages are structured (vowels, consonants, consonant conjuncts) is important if you wish to apply for this project. Knowledge about fonts, typefaces and rendering engines is good to have. Deep understanding of mobile application development on Android. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on a virtual keyboard on Android.
 
 ###Details:
 
