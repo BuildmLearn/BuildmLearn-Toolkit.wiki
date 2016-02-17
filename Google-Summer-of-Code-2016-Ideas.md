@@ -5,9 +5,9 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2016 prog
 Broadly, the ideas listed below consists of the following. Probable mentors are mentioned for each of the ideas in the sections which are elaborated below.
 
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
-2. [Indic Language Input Tool (ILIT) for Android](#2-indic-language-input-tool-ilit-for-android)
-3. [mConference Framework](#3-mconference-framework)
-4. [University Campus Portal (UCP)](#4-university-campus-portal-ucp)
+2. [mConference Framework](#2-mconference-framework)
+3. [University Campus Portal (UCP)](#3-university-campus-portal-ucp)
+4. [Indic Language Input Tool (ILIT) for Android](#4-indic-language-input-tool-ilit-for-android)
 5. [Educational mobile applications](#5-educational-mobile-applications)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn); the mentors are active in the group.
@@ -47,52 +47,9 @@ We expect that the student is able to complete the development of template appli
 The final goal of this project is to release a new version of BuildmLearn Toolkit with the above four templates by the end of GSoC.
 
 ###Where do I start?
-Being well familiar with the BuildmLearn toolkit application is important if you wish to take up this task. We suggest that students install the application (available in [Google Play store](https://play.google.com/store/apps/details?id=org.buildmlearn.toolkit)) and explore the functionality of the exiting templates. Moreover, you may also try to fork the exisiting source code of the application, compile it and try fixing any open issues on GitHub for the application.
+Being well familiar with the BuildmLearn toolkit application is important if you wish to take up this task. We suggest that students install the application (available in [Google Play store](https://play.google.com/store/apps/details?id=org.buildmlearn.toolkit)) and explore the functionality of the exiting templates. Moreover, you may also try to fork the existing source code of the application, compile it and try fixing any open issues on GitHub for the application.
 
-
-##2. Indic Language Input Tool (ILIT) for Android
-
-**Probable Mentor:** [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
-
-**Difficulty Level:** Intermediate to Advanced
-
-###Summary:
-Today, the available keypads for Indic language input are limited. Besides, using existing solutions for typing in one's native language is tedious. We are looking to develop an easy-to-use Android keypad which makes typing in Indic languages really easy.
-
-###Skills:
-Understanding how languages are structured (vowels, consonants, consonant conjuncts) is important if you wish to apply for this project. Knowledge about fonts, typefaces and rendering engines is good to have. Deep understanding of mobile application development on Android. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on a virtual keyboard on Android.
-
-###Details:
-
-The primary goal of this task is to create a virtual keypad for Indian languages. Indic Language Input Tool (ILIT) would help users type in the selected Indian language easily. We are looking to develop an easy-to-use and innovative keypad layouts that represent the complex indian languages on small screen devices.
-
-Android allows to develop custom keypad (virtual keyboards) layouts and install them. The user is allowed to switch between the available input options as per his need. This project would be about creating one such input keypad (probably with multiple layout designs) for Indic input. Since we are targeting multiple languages with this keypad, the layout design should be scalable for multiple indian languages. To start with we are targeting the following Indian languages:
-
-- Assamese (অসমীয়া)
-- Bengali (বাংলা)
-- Gujarati (ગુજરાતી)
-- Hindi (हिंदी)
-- Kannada (ಕನ್ನಡ)
-- Malayalam (മലയാളം)
-- Marathi (मराठी)
-- Odia (ଓଡ଼ିଆ)
-- Punjabi (ਪੰਜਾਬੀ)
-- Tamil (தமிழ்)
-- Telugu (తెలుగు)
-
-We would prefer the language mapping i.e. the vowels, consonants and consonant conjuncts to be read from an XML or JSON file and then rendered onto the keypad. 
-
-###Expected result:
-We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimilist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
-
-The second version of the version is expected close to final evaluation period. This version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape by final evaluation.
-
-The final goal for this project is to publish the Indic Language Input Tool (ILIT) to Google Play Store by the end of GSoC.
-
-###Where do I start?
-Familiarize yourself with the basics of Android application development. If you already know the basics of Android application development, you may start by preparing wireframes for the application. We suggest that you familiarize yourself with the Android Material Design Guidelines by Google as you work on the wireframes. Students may research on various aspects of the application and come up with a plan of action to develop them. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
-
-##3. mConference Framework
+##2. mConference Framework
 
 **Probable Mentor:** [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn), [Mridula Benjamin](https://groups.google.com/forum/#!forum/buildmlearn)
 
@@ -134,7 +91,7 @@ The final goal for this project is publish this Framework and make it available 
 Familiarize yourself with the basics of Android application development. If you already know the basics of Android application development, you may start by preparing wireframes for the application. We suggest that you familiarize yourself with the Android Material Design Guidelines by Google as you work on the wireframes. Students may research on various aspects of the application and come up with a plan of action to develop them. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
 
 
-##4. University Campus Portal (UCP)
+##3. University Campus Portal (UCP)
 
 **Probable Mentor:** [Avnee Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
@@ -174,6 +131,48 @@ The final goal for this project is to make this web application available to som
 - Start by studying basic [Python](https://docs.python.org/2/tutorial/) and [Django tutorials](https://www.djangoproject.com/)
 - Familiarize yourself with Twitter's Bootstrap framework: http://startbootstrap.com
 - Next, try to create a basic web application using Django and Bootstrap framework. If you've already done this, spend time on working on a responsive design for the web application and get some feedback from the mentors on your draft proposal.
+
+##4. Indic Language Input Tool (ILIT) for Android
+
+**Probable Mentor:** [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
+
+**Difficulty Level:** Intermediate to Advanced
+
+###Summary:
+Today, the available keypads for Indic language input are limited. Besides, using existing solutions for typing in one's native language is tedious. We are looking to develop an easy-to-use Android keypad which makes typing in Indic languages really easy.
+
+###Skills:
+Understanding how languages are structured (vowels, consonants, consonant conjuncts) is important if you wish to apply for this project. Knowledge about fonts, typefaces and rendering engines is good to have. Deep understanding of mobile application development on Android. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on a virtual keyboard on Android.
+
+###Details:
+
+The primary goal of this task is to create a virtual keypad for Indian languages. Indic Language Input Tool (ILIT) would help users type in the selected Indian language easily. We are looking to develop an easy-to-use and innovative keypad layouts that represent the complex indian languages on small screen devices.
+
+Android allows to develop custom keypad (virtual keyboards) layouts and install them. The user is allowed to switch between the available input options as per his need. This project would be about creating one such input keypad (probably with multiple layout designs) for Indic input. Since we are targeting multiple languages with this keypad, the layout design should be scalable for multiple indian languages. To start with we are targeting the following Indian languages:
+
+- Assamese (অসমীয়া)
+- Bengali (বাংলা)
+- Gujarati (ગુજરાતી)
+- Hindi (हिंदी)
+- Kannada (ಕನ್ನಡ)
+- Malayalam (മലയാളം)
+- Marathi (मराठी)
+- Odia (ଓଡ଼ିଆ)
+- Punjabi (ਪੰਜਾਬੀ)
+- Tamil (தமிழ்)
+- Telugu (తెలుగు)
+
+We would prefer the language mapping i.e. the vowels, consonants and consonant conjuncts to be read from an XML or JSON file and then rendered onto the keypad. 
+
+###Expected result:
+We expect that the student is able to deliver the application in two stages: The first version of the application is something that we would like to see by midterm evaluation period. This version of the application should have minimilist UI with most of the functionality in place. We will make this version of the application available to limited users and developer community to get some feedback.
+
+The second version of the version is expected close to final evaluation period. This version of the application is expected to be complete in all aspects of UI and functionality. The application should be well tested and the student should try to fix reported bugs and issues. We would also like the student to work on the design and code level documentation, which should be in good shape by final evaluation.
+
+The final goal for this project is to publish the Indic Language Input Tool (ILIT) to Google Play Store by the end of GSoC.
+
+###Where do I start?
+Familiarize yourself with the basics of Android application development. If you already know the basics of Android application development, you may start by preparing wireframes for the application. We suggest that you familiarize yourself with the Android Material Design Guidelines by Google as you work on the wireframes. Students may research on various aspects of the application and come up with a plan of action to develop them. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
 
 ##5. Educational Mobile Applications
 
