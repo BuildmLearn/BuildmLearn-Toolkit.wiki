@@ -1,4 +1,4 @@
-BuildmLearn would be applying to participate in [Google Summer of Code 2016 program](https://summerofcode.withgoogle.com/). This page lists some the ideas for adding features to BuildmLearn Toolkit as well as developing Educational mobile apps and frameworks. We suggest the students to submit proposals based on the ideas listed below. While we are also open to new ideas, the ones listed below fit in our roadmap and future development.
+BuildmLearn would be applying to participate in [Google Summer of Code 2016 program](https://summerofcode.withgoogle.com/). This page lists some ideas for adding features to BuildmLearn Toolkit as well as developing Educational mobile apps and frameworks. We suggest the students to submit proposals based on the ideas listed below. While we are also open to new ideas, the ones listed below fit in our roadmap and future development.
 
 > **Note:** Students interested in submitting a proposal to our organisation should read the general instructions on this page: [[Guidance for Students]].
 
