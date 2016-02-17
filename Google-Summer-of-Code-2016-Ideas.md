@@ -7,7 +7,7 @@ Broadly, the ideas listed below consists of the following. Probable mentors are 
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
 2. [Indic Language Input Tool (ILIT) for Android](#2-indic-language-input-tool-ilit-for-android)
 3. [mConference Framework](#3-mconference-framework)
-4. [University Campus Portal](#4-university-campus-portal-ucp)
+4. [University Campus Portal (UCP)](#4-university-campus-portal-ucp)
 5. [Educational mobile applications](#5-educational-mobile-applications)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn); the mentors are active in the group.
@@ -19,10 +19,10 @@ Please feel free to connect with the mentors listed about the ideas. We encourag
 **Difficulty Level:** Intermediate
 
 ###Summary:
-BuildmLearn Toolkit currently supports four mobile application templates (viz. Basic mLearning, Quiz, Flashcards and Learn Spellings). This task involves developing listed templates and integrating them with the current application.
+The android version of BuildmLearn Toolkit currently supports four mobile application templates (viz. Basic mLearning, Quiz, Flashcards and Learn Spellings). This task involves developing new templates (see details) and integrating them with the current application.
 
 ###Skills:
-Basic knowledge of developing mobile applications on Android is required. Preference would be given to students who have previously developed and published android applications in Google Play store. Bonus points for having worked on other popular mobile platforms like Windows Phone or iOS, in addition to Android.
+Basic knowledge of developing mobile applications on Android is required. Preference would be given to students who have previously developed and published android applications in Google Play store. 
 
 ###Details:
 The current version of BuildmLearn Toolkit application allows the users to create four types of applications 1) Basic mLearning 2) Quiz 3) Flash cards collection and 4) Learn Spellings application. For the next version of the application, we would like to have following templates incorporated. In this task, the student would be involved in developing android application for the following four templates, and integrating them with the BuildmLearn Toolkit application.
@@ -166,7 +166,7 @@ The tasks for implementing this project are:
 * Developing on the frontend - This phase would include writing HTML pages for different features of the application. We would suggest using Bootstrap framwork for designing a responsive frontend. The pages should render well on different browsers (primarily Chrome, Safari and Firefox) as well as mobile browsers. It would be great to have a couple of configurable designs (themes) available for the users.
 
 ###Expected result:
-We would expect the student to finish working on the Design, Data Schema and APIs (along with the documentation) by midterm evaluation period. By final evaluations, we expect the student to finish implementing the frontend with atleast two themes.
+We would expect the student to finish working on the Design, Data Schema and APIs (along with the documentation) by midterm evaluation period. By final evaluations, we expect the student to finish implementing the front-end with atleast two themes.
 
 The final goal for this project is to make this web application available to some universities and get some feedback by the end of GSoC.
 
@@ -195,7 +195,7 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 Difficulty Level: Advanced
 
-With this mobile application, we aim to help students to get the best mobile screen experience to space. 
+With this mobile application, we aim to help students to get the best mobile screen experience of outer space. 
 
 The idea is to develop an application that provides a planetarium experience on the phone or tablet device. The application should give an audio-visual experience to the user as he navigates through the space. Important stars, moons and planets are highlighted and brief historic relevance is narrated. Space missions are highlighted as the user navigates through different planets. Details about important comets, meteorites and life-cyle of a star are explained. The application should give an ‘immersive feel’ to the user who is exploring various aspects of space.
 
@@ -235,4 +235,4 @@ The final goal for this project is to publish the selected mobile application to
 
 ###Where do I start?
 
-We recommend that students should first choose one of the applications (from the above list) that interests them the most. Once the students have selected an application, the next step would be to create wireframes / mockups for them. Students may also want to research on various aspects of the application and come up with a plan of action to develop them. It is also recommended that students go through the application development guidelines of the platform they wish to develop the application for. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.### 
+We recommend that students should first choose one of the applications (from the above list) that interests them the most. Once the students have selected an application, the next step would be to create wireframes / mockups for them. Students may also want to research on various aspects of the application and come up with a plan of action to develop them. It is also recommended that students go through the application development guidelines of the platform they wish to develop the application for. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
