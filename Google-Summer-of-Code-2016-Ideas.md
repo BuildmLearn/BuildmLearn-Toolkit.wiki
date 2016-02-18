@@ -2,7 +2,7 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2016 prog
 
 > **Note:** Students interested in submitting a proposal to our organisation should read the general instructions on this page: [[Guidance for Students]].
 
-Broadly, the ideas listed below consists of the following. Probable mentors are mentioned for each of the ideas in the sections which are elaborated below.
+Broadly, the ideas listed below consist of the following. Probable mentors are mentioned for each of the ideas in the sections which are elaborated below.
 
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
 2. [mConference Framework](#2-mconference-framework)
@@ -39,10 +39,10 @@ This effort would mainly contain the following todos:
 
 * Developing the template applications - The UI of the template applications should be in sync with the preview of the app shown in the simulator of BuildmLearn Toolkit. We strongly recommend using the material design guidelines for application design.
 
-* Integrating the mobile apps with the toolkit - Next step of this task would be to integrate the developed templates with the BuildmLearn Toolkit application. The developer would have to work on the UI for accepting user input (forms) as well as the simulator for these templates. After this integration, the toolkit should successfully generate apps created with the above four templates. 
+* Integrating the mobile apps with the toolkit - Next step of this task would be to integrate the new templates with the BuildmLearn Toolkit application. The developer would have to work on the UI for accepting user input (forms) as well as the simulator for these templates. After this integration, the toolkit should successfully generate apps created with the above four templates. 
 
 ###Expected result:
-We expect that the student is able to complete the development of template applications by the midterm evaluation period. Integrating the template apps with BuildmLearn Toolkit app should be completed by final evaluation period. Additionally, we expect that the design and code level documentation should be in good shape for final evaluation.
+We expect that the student is able to complete the development of the new template applications by the midterm evaluation period. Integrating the new template apps with BuildmLearn Toolkit app should be completed by final evaluation period. Additionally, we expect that the design and code level documentation should be in good shape for final evaluation.
 
 The final goal of this project is to release a new version of BuildmLearn Toolkit with the above four templates by the end of GSoC.
 
