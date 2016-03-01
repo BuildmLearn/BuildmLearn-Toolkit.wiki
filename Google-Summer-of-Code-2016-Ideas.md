@@ -51,7 +51,7 @@ Being well familiar with the BuildmLearn toolkit application is important if you
 
 ##2. mConference Framework
 
-**Probable Mentor:** [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn), [Mridula Benjamin](https://groups.google.com/forum/#!forum/buildmlearn)
+**Probable Mentor:** [Rahul Ahuja](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Easy
 
