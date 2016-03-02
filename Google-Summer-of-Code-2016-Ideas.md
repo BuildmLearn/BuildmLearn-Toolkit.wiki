@@ -176,7 +176,7 @@ Familiarize yourself with the basics of Android application development. If you 
 
 ##5. Educational Mobile Applications
 
-**Probable Mentor:** [Aditi Sharma](https://groups.google.com/forum/#!forum/buildmlearn), [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
+**Probable Mentor:** [Aditi Sharma](https://groups.google.com/forum/#!forum/buildmlearn), [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn), [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Mentioned against each mobile application
 
