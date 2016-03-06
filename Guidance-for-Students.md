@@ -46,7 +46,7 @@ We would also prefer that project proposals have milestones wherein students wou
 
 Familiarity with Git/Github workflows would be good to have.
 
-If you wish - you can request for a review of the draft proposal before submitting to Google. This is only if you are ready with your proposal early enough. 
+If you wish - you can request for a [review of the draft proposal](https://goo.gl/q0YNLZ) before submitting to Google. This is only if you are ready with your proposal early enough. 
 
 ##Where should I submit the proposal?
 You would be able to submit the proposal on the [GSoC website](https://summerofcode.withgoogle.com/) starting 15th March 2016. Please do not email us your proposals, you need to submit them to google.
