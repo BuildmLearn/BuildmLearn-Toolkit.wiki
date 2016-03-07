@@ -106,7 +106,7 @@ We have chosen to develop this project in Python, using Django web framework. Ba
 ###Details:
 With an initial research amongst universities, we have sensed a need of a free and open source web platform which can be hosted by the universities. The purpose of this web platform would be to provide a common forum for students and teachers of the university. 
 
-Each student or teach in a university would be entitled to one registered account on the portal. The features available on the portal include:  
+Each student or teacher in a university would be entitled to one registered account on the portal. The features available on the portal include:  
 
 - Discussions
 - News and Events Dashboard
