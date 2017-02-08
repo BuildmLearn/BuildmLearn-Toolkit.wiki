@@ -16,7 +16,7 @@ Please feel free to connect with the mentors listed about the ideas. We encourag
 
 ##1. Adding new templates to BuildmLearn Toolkit Android app
 
-**Probable Mentor:** [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
+**Probable Mentor:** [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn), [Anupam Das](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Intermediate
 
@@ -119,7 +119,7 @@ The final goal for this project is to make this application available to some un
 
 ##4. Accessibility framework for Android apps for Education purposes
 
-**Probable Mentor:** [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
+**Probable Mentor:** [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Intermediate to Advanced
 
@@ -150,7 +150,7 @@ Familiarise yourself with the basics of Android application development. If you 
 
 ##5. Educational Mobile Applications
 
-**Probable Mentor:** [Aditi Sharma](https://groups.google.com/forum/#!forum/buildmlearn), [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn), [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
+**Probable Mentor:**  [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn), [Neha Dhanwani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Mentioned against each mobile application
 
