@@ -1,8 +1,6 @@
 BuildmLearn would be applying to participate in [Google Summer of Code 2017 program](https://summerofcode.withgoogle.com/). This page lists some ideas for adding features to our flagship BuildmLearn Toolkit, existing applications as well as developing new Educational mobile apps and frameworks. We suggest the students to submit proposals based on the ideas listed below. While we are also open to new ideas, the ones listed below fit in our roadmap and future development.
 
-> **Note:** Students interested in submitting a proposal to our organisation should read the general instructions on this page: [[Guidance for Students]].
-
-> **Note:** Students interested in contributing to PRs prior to GSoC should read our contribution guidelines here: [[Contribution Guidelines]].
+> **Note:** Students interested in submitting a proposal to our organisation or sending in PRs should read the general instructions on this page: [[Guidance for Students]].
 
 Broadly, the ideas listed below consist of the following. Probable mentors and their contact information are mentioned for each of the ideas in the sections which are elaborated below.
 
