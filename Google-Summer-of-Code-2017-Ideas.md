@@ -84,7 +84,7 @@ Familiarise yourself with the basics of iOS application development. If you alre
 
 **Probable Mentor:** [Avnee Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
-**Difficulty Level:** Intermediate
+**Difficulty Level:** Easy to Intermediate
 
 ###Summary:
 University Campus Portal (UCP) is a Free & Open source Web application for Universities. Universities are able to deploy this web application on their university server and make it available to use for their students and professors. This task is about developing an open source mobile application on Android platform which makes UCP more accesible to it's users.
@@ -161,7 +161,15 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 ###Details:
 
-**(i) 'Planetarium' application (Android)**
+**(i) 'Interactive periodic table (Android)**
+
+Difficulty Level: Intermediate 
+
+This mobile application is targeted at school and university students studying Chemistry.
+
+The idea is to build an amazingly interactive periodic table with dynamic layouts showing names, electrons, oxidation, trend visualization, orbitals, isotopes, and compound search. Each element on the table can be interacted with and will have a detail page. Details about the element and additional dynamic information fetched from Science Daily (or other similar source) would be available on this screen. It would be great to explore exisiting animation frameworks, specially the recently released open source animation library Lottie (https://github.com/airbnb/lottie-android) by Airbnb.
+
+**(ii) 'Planetarium' application (Android)**
 
 Difficulty Level: Advanced
 
@@ -170,14 +178,6 @@ With this mobile application, we aim to help students to get the best mobile scr
 The idea is to develop an application that provides a planetarium experience on the phone or tablet device. The application should give an audio-visual experience to the user as he navigates through the space. Important stars, moons and planets are highlighted and brief historic relevance is narrated. Space missions are highlighted as the user navigates through different planets. Details about important comets, meteorites and life-cyle of a star are explained. The application should give an ‘immersive feel’ to the user who is exploring various aspects of space.
 
 We will be looking at developing creative user interfaces that would engage the user to explore various aspects of the application. Indigenously developed 3D animations and visualizations are great to have in this application.
-
-**(ii) 'Interactive periodic table (Android)**
-
-Difficulty Level: Intermediate to Advanced 
-
-This mobile application is targeted at school and university students studying Chemistry.
-
-The idea is to build an amazingly interactive periodic table with dynamic layouts showing names, electrons, oxidation, trend visualization, orbitals, isotopes, and compound search. Each element on the table can be interacted with and will have a detail page. Details about the element and additional dynamic information fetched from Science Daily (or other similar source) would be available on this screen. It would be great to explore exisiting animation frameworks, specially the recently released open source animation library Lottie (https://github.com/airbnb/lottie-android) by Airbnb.
 
 **(iii) Wikipedia Mobile Editor (Android)**
 
