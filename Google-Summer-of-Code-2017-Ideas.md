@@ -7,9 +7,9 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2017 prog
 Broadly, the ideas listed below consist of the following. Probable mentors and their contact information are mentioned for each of the ideas in the sections which are elaborated below.
 
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
-2. BuildmLearn Toolkit Support for iOS apps(#2-buildmlearn-toolkit-support-for-ios-apps)
-3. Mobile application for UCP (University Campus Portal)(#3-android-application-for-ucp-university-campus-portal)
-4. Accessibility framework for Android apps(#4-accessibility-framework-for-android-apps-for-education-purposes
+2. [BuildmLearn Toolkit Support for iOS apps](#2-buildmlearn-toolkit-support-for-ios-apps)
+3. [Mobile application for UCP (University Campus Portal)](#3-android-application-for-ucp-university-campus-portal)
+4. [Accessibility framework for Android apps](#4-accessibility-framework-for-android-apps-for-education-purposes
 5. [Educational mobile applications](#5-educational-mobile-applications)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn); the mentors are active in the group. Also posting in the mailing list allows other active contributors 
@@ -132,8 +132,11 @@ Android allows developers to design apps to support accessibility needs. Moreove
 
 Features of this framework would be: 
 1. Read out the characters pressed on a keyboard. Detect gestures on a keypad and read out nearby keys.
+
 2. Showing a top window while the user is typing through the keypad. Use the top window to show contextual information like definitions from wikipedia, dictionary, etc.
+
 3. Read out the options for the tapped widget. For example if the user clicks on a message - read out options like "Google this", "Wikipedia this", "Ask question about this?"
+
 4. Allow easy navigations to frequently used functions of a phone.
 
 These features need to be developed as a framework (SDK) that other developers can use in their apps.
