@@ -164,7 +164,7 @@ To get selected for this, it is good to have some knowledge of mobile applicatio
 
 ###Details:
 
-**(i) 'Planetarium' application**
+**(i) 'Planetarium' application (Android)**
 
 Difficulty Level: Advanced
 
