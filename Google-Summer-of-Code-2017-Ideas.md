@@ -8,7 +8,7 @@ Broadly, the ideas listed below consist of the following. Probable mentors and t
 
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
 2. [BuildmLearn Toolkit Support for iOS apps](#2-buildmlearn-toolkit-support-for-ios-apps)
-3. [Mobile application for UCP (University Campus Portal)](#3-android-application-for-ucp-university-campus-portal)
+3. [Android application for University Campus Portal](#3-android-application-for-ucp-university-campus-portal)
 4. [Accessibility framework for Android apps](#4-accessibility-framework-for-android-apps-for-education-purposes)
 5. [Educational mobile applications](#5-educational-mobile-applications)
 
@@ -82,8 +82,7 @@ The final goal for this project is to publish this app to Apple app store.
 ###Where do I start?
 Familiarise yourself with the basics of iOS application development. If you already know the basics of iOS application development, you may start by preparing wireframes for the app on iOS. We would like to follow Apple Human Interface Guidelines, so you may want to familiarise yourself with these and try to build some sample screens. Students may research on various aspects of the application and come up with a plan of action to develop them. Including technical details of APIs, 3rd party libraries and wireframes in your proposals is strongly recommended.
 
-
-##3. Android application for UCP (University Campus Portal)
+##3. Android application for University Campus Portal
 
 **Probable Mentor:** [Avnee Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
