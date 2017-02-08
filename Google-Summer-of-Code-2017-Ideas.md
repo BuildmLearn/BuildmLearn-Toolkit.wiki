@@ -128,13 +128,10 @@ Accessibility is an important part of any app. By integrating accessible compone
 Android allows developers to design apps to support accessibility needs. Moreover, Android also has libraries that allow floating windows on any screen (example, Truecaller application, Facebook chat heads). The primary goal of this task is to create a re-usable framework for educational purposes. 
 
 Features of this framework would be: 
-1. Read out the characters pressed on a keyboard. Detect gestures on a keypad and read out nearby keys.
-
-2. Showing a top window while the user is typing through the keypad. Use the top window to show contextual information like definitions from wikipedia, dictionary, etc.
-
-3. Read out the options for the tapped widget. For example if the user clicks on a message - read out options like "Google this", "Wikipedia this", "Ask question about this?"
-
-4. Allow easy navigations to frequently used functions of a phone.
+*  Read out the characters pressed on a keyboard. Detect gestures on a keypad and read out nearby keys.
+* Showing a top window while the user is typing through the keypad. Use the top window to show contextual information like definitions from wikipedia, dictionary, etc.
+* Read out the options for the tapped widget. For example if the user clicks on a message - read out options like "Google this", "Wikipedia this", "Ask question about this?"
+* Allow easy navigations to frequently used functions of a phone.
 
 These features need to be developed as a framework (SDK) that other developers can use in their apps.
 
