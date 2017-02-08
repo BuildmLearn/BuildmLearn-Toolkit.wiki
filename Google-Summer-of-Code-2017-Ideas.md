@@ -2,7 +2,7 @@ BuildmLearn would be applying to participate in [Google Summer of Code 2017 prog
 
 > **Note:** Students interested in submitting a proposal to our organisation or sending in PRs should read the general instructions on this page: [[Guidance for Students]].
 
-Broadly, the ideas listed below consist of the following. Probable mentors and their contact information are mentioned for each of the ideas in the sections which are elaborated below.
+The ideas are listed below. Each idea lists the details, difficulty level, skills required and expected outcomes.Probable mentors and their contact information are also mentioned for each of the ideas in the sections which are elaborated below. 
 
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
 2. [BuildmLearn Toolkit Support for iOS apps](#2-buildmlearn-toolkit-support-for-ios-apps)
