@@ -180,7 +180,7 @@ Difficulty Level: Intermediate to Advanced
 
 This mobile application is targeted at school and university students studying Chemistry.
 
-The idea is to build an amazingly interactive periodic table with dynamic layouts showing names, electrons, oxidation, trend visualization, orbitals, isotopes, and compound search. Each element on the table would be interable and will have a detail page. Details about the element and additional dymanic information fetched from a Science daily would be available on this screen. It would be great to explore exisiting animation frameworks, specially the recently released open source animation library Lottie (https://github.com/airbnb/lottie-android) by Airbnb.
+The idea is to build an amazingly interactive periodic table with dynamic layouts showing names, electrons, oxidation, trend visualization, orbitals, isotopes, and compound search. Each element on the table can be interacted with and will have a detail page. Details about the element and additional dynamic information fetched from Science Daily (or other similar source) would be available on this screen. It would be great to explore exisiting animation frameworks, specially the recently released open source animation library Lottie (https://github.com/airbnb/lottie-android) by Airbnb.
 
 **(iii) Wikipedia Mobile Editor (Android)**
 
