@@ -9,7 +9,7 @@ Broadly, the ideas listed below consist of the following. Probable mentors and t
 1. [Adding new templates to BuildmLearn Toolkit Android app](#1-adding-new-templates-to-buildmlearn-toolkit-android-app)
 2. [BuildmLearn Toolkit Support for iOS apps](#2-buildmlearn-toolkit-support-for-ios-apps)
 3. [Mobile application for UCP (University Campus Portal)](#3-android-application-for-ucp-university-campus-portal)
-4. [Accessibility framework for Android apps](#4-accessibility-framework-for-android-apps-for-education-purposes
+4. [Accessibility framework for Android apps](#4-accessibility-framework-for-android-apps-for-education-purposes)
 5. [Educational mobile applications](#5-educational-mobile-applications)
 
 Please feel free to connect with the mentors listed about the ideas. We encourage you to post in our [BuildmLearn Google group](https://groups.google.com/forum/#!forum/buildmlearn); the mentors are active in the group. Also posting in the mailing list allows other active contributors 
