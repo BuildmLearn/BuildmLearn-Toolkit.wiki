@@ -82,7 +82,7 @@ Familiarise yourself with the basics of iOS application development. If you alre
 
 ##3. Android application for University Campus Portal
 
-**Probable Mentor:** [Avnee Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
+**Probable Mentor:** [Pankaj Nathani](https://groups.google.com/forum/#!forum/buildmlearn)
 
 **Difficulty Level:** Easy to Intermediate
 
